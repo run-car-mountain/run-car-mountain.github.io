@@ -9,13 +9,13 @@ menus:
     weight: 20
 tags: 
   - Links
-ShowToc: true
-TocOpen: true
+ShowToc: false
 ---
+
+{{< link-collection >}}
 
 {{< image-resize src="link_collection.jpg" alt="book digital" width="50%" >}}
 
-This page is an assortment of interesting links and ressources I collect over time.
-Links to the major topics:
+This page is an assortment of interesting links and resources I collect over time.
 
-{{< include "link_collection.html" >}}
+{{< /link-collection >}}
