@@ -5,6 +5,8 @@ blog post. It reads the curated spreadsheet, builds a table of contents, and
 renders each entry as a small HTML snippet.
 """
 
+from datetime import date, datetime
+from html import escape
 from pathlib import Path
 from typing import List, Optional, Tuple
 
@@ -28,6 +30,8 @@ def optional_text(value) -> Optional[str]:
 
     if pd.isna(value):
         return None
+    if isinstance(value, (date, datetime)):
+        return value.strftime("%Y-%m-%d")
     text = str(value).strip()
     return text or None
 
@@ -50,6 +54,10 @@ def generate_sections(df: pd.DataFrame) -> Tuple[List[str], List[str]]:
         # Skip rows missing the minimum fields for a useful entry.
         if not category or not title or not url:
             continue
+
+        # Older entries also contain bare domains, which HTML treats as local paths.
+        if "://" not in url:
+            url = "https://" + url
 
         entries.append(
             {
@@ -76,22 +84,22 @@ def generate_sections(df: pd.DataFrame) -> Tuple[List[str], List[str]]:
             if current_category is not None:
                 html_lines.append('<br class="small-break">')
             anchor = category_anchor(category)
-            html_lines.append(f'<h1 id="{anchor}">{category}</h1>')
-            toc_lines.append(f'<li><a href="#{anchor}">{category}</a></li>')
+            html_lines.append(f'<h1 id="{escape(anchor)}">{escape(category)}</h1>')
+            toc_lines.append(f'<li><a href="#{escape(anchor)}">{escape(category)}</a></li>')
             current_category = category
 
-        title_line = f'<a href="{entry["url"]}">{entry["title"]}</a>'
+        title_line = f'<a href="{escape(entry["url"])}">{escape(entry["title"])}</a>'
         if entry["author"]:
-            title_line += f" | {entry['author']}"
+            title_line += f" | {escape(entry['author'])}"
         html_lines.append(f"<p>{title_line}</p>")
 
         if entry["keywords"]:
             html_lines.append(
-                f"<p><strong>keywords:</strong> {entry['keywords']}</p>"
+                f"<p><strong>keywords:</strong> {escape(entry['keywords'])}</p>"
             )
         if entry["comment"]:
             html_lines.append(
-                f"<p><strong>comment:</strong> {entry['comment']}</p>"
+                f"<p><strong>comment:</strong> {escape(entry['comment'])}</p>"
             )
 
         info_line = []
@@ -100,7 +108,7 @@ def generate_sections(df: pd.DataFrame) -> Tuple[List[str], List[str]]:
         if entry["date"]:
             info_line.append(entry["date"])
         if info_line:
-            html_lines.append(f"<p><strong>info:</strong> {' | '.join(info_line)}</p>")
+            html_lines.append(f"<p><strong>info:</strong> {escape(' | '.join(info_line))}</p>")
 
         html_lines.append('<br class="small-break">')
 

@@ -12,26 +12,117 @@
 <li><a href="#virtual-reality">Virtual Reality</a></li>
 </ul>
 <h1 id="database">Database</h1>
+<p><a href="https://jnidzwetzki.github.io/2025/07/05/postgresql-flamegraph.html">Analyzing PostgreSQL Performance Using Flame Graphs</a> | Jan Nidzwetzki</p>
+<p><strong>keywords:</strong> postgresql, profiling, flame graphs, performance</p>
+<p><strong>comment:</strong> Explains how to collect and read flame graphs when investigating PostgreSQL performance. Includes practical commands for finding where queries spend CPU time.</p>
+<p><strong>info:</strong> blog | 2025-07-05</p>
+<br class="small-break">
+<p><a href="https://btree.app">B Tree Visualization</a></p>
+<p><strong>keywords:</strong> btree, data structures, visualization</p>
+<p><strong>comment:</strong> Interactive visualization for exploring B-tree structure.</p>
+<p><strong>info:</strong> web app</p>
+<br class="small-break">
+<p><a href="https://blog.jcole.us/2013/01/10/btree-index-structures-in-innodb/">B+Tree index structures in InnoDB</a> | Jeremy Cole</p>
+<p><strong>keywords:</strong> mysql, innodb, btree, database internals</p>
+<p><strong>comment:</strong> Explains the logical structure of InnoDB indexes using diagrams and concrete examples. Covers root, internal and leaf pages and their relation to stored rows.</p>
+<p><strong>info:</strong> blog | 2013-01-10</p>
+<br class="small-break">
+<p><a href="https://planetscale.com/blog/btrees-and-database-indexes">B-trees and database indexes</a> | Ben Dicken</p>
+<p><strong>keywords:</strong> btree, database index, mysql, visualization</p>
+<p><strong>comment:</strong> Interactive introduction to B-trees and B+trees. Explains how databases use them and how primary-key size and insertion order influence index performance.</p>
+<p><strong>info:</strong> blog | 2024-09-09</p>
+<br class="small-break">
+<p><a href="https://www.youtube.com/@benjdicken/streams">Ben Dicken&#x27;s livestreams</a> | Ben Dicken</p>
+<p><strong>keywords:</strong> database, distributed systems, software engineering</p>
+<p><strong>comment:</strong> YouTube livestream collection on databases, distributed systems and software engineering.</p>
+<p><strong>info:</strong> youtube</p>
+<br class="small-break">
+<p><a href="https://planetscale.com/blog/benchmarking-postgres-17-vs-18">Benchmarking Postgres 17 vs 18</a> | Ben Dicken</p>
+<p><strong>keywords:</strong> postgresql, async io, io_uring, benchmarking</p>
+<p><strong>comment:</strong> Compares PostgreSQL 17 and 18 under different read workloads and concurrency levels. Examines synchronous I/O, worker processes and io_uring.</p>
+<p><strong>info:</strong> blog | 2025-10-14</p>
+<br class="small-break">
+<p><a href="https://www.nan.fyi/database">Build Your Own Database</a> | Nanda Syahrasyad</p>
+<p><strong>keywords:</strong> database, key value store, storage, visualization</p>
+<p><strong>comment:</strong> Interactive walkthrough of building a key-value database from scratch. Starts with a file and develops the storage and lookup ideas step by step.</p>
+<p><strong>info:</strong> blog</p>
+<br class="small-break">
 <p><a href="https://www.scylladb.com/2024/11/25/database-internals-working-with-io/">Database Internals: Working with IO</a> | Pavel Emelyanov</p>
+<p><strong>keywords:</strong> database, linux, io, ssd</p>
 <p><strong>comment:</strong> Discusses IO operations for databases.</p>
-<p><strong>info:</strong> 2024-11-25 00:00:00</p>
+<p><strong>info:</strong> blog | 2024-11-25</p>
 <br class="small-break">
 <p><a href="https://muratbuffalo.blogspot.com/2024/11/dbsp-automatic-incremental-view.html?m=1">DBSP: Automatic incremental view maintenance for rich query languages</a> | Murat Demirbas</p>
 <p><strong>keywords:</strong> database, incremental loading</p>
 <p><strong>comment:</strong> Programming language to express incremental data in streams. Includes a Rust library.</p>
-<p><strong>info:</strong> blog | 2024-11-19 00:00:00</p>
+<p><strong>info:</strong> blog | 2024-11-19</p>
+<br class="small-break">
+<p><a href="https://hannes.spicytakes.org/">Hannes Mühleisen: talks on DuckDB and databases</a> | Hannes Mühleisen (talks)</p>
+<p><strong>keywords:</strong> duckdb, analytical database, query optimization</p>
+<p><strong>comment:</strong> Collection of summaries and quotes from talks and podcasts about DuckDB and analytical data systems. Useful for finding discussions of local compute and database architecture.</p>
+<p><strong>info:</strong> website</p>
+<br class="small-break">
+<p><a href="https://arxiv.org/abs/2512.04859v1">High-Performance DBMSs with io_uring: When and How to use it</a> | Matthias Jasny, Muhammad El-Hindi, Tobias Ziegler, Viktor Leis, Carsten Binnig</p>
+<p><strong>keywords:</strong> database internals, io_uring, async io, performance</p>
+<p><strong>comment:</strong> Research paper on integrating io_uring into database storage and network operations. Examines when batching and advanced I/O features improve end-to-end performance.</p>
+<p><strong>info:</strong> research paper | 2025-12-04</p>
+<br class="small-break">
+<p><a href="https://github.com/penberg/hiisi">Hiisi</a> | Pekka Enberg</p>
+<p><strong>keywords:</strong> rust, sqlite, libsql, deterministic simulation testing</p>
+<p><strong>comment:</strong> Experimental libSQL server in Rust that follows a TigerBeetle-inspired architecture for deterministic simulation testing. Includes a simulator and remote SQL server.</p>
+<p><strong>info:</strong> github</p>
+<br class="small-break">
+<p><a href="https://peterullrich.com/listen-to-database-changes-through-the-postgres-wal">Listen to Database Changes through the Postgres WAL</a> | Peter Ullrich</p>
+<p><strong>keywords:</strong> postgresql, wal, logical replication, elixir</p>
+<p><strong>comment:</strong> Detailed guide to receiving database changes through PostgreSQL&#x27;s write-ahead log. Explains publications and replication slots, with an Elixir implementation.</p>
+<p><strong>info:</strong> blog | 2025-11-03</p>
+<br class="small-break">
+<p><a href="https://github.com/supabase/etl">Supabase ETL</a> | Supabase</p>
+<p><strong>keywords:</strong> postgresql, rust, replication, change data capture</p>
+<p><strong>comment:</strong> Postgres replication engine in Rust that performs an initial table sync and then streams changes. Can be embedded as a library or run as a standalone process.</p>
+<p><strong>info:</strong> library</p>
+<br class="small-break">
+<p><a href="https://pthorpe92.dev/databasemaxxing/">The absolute beginners guide to databasemaxxing</a> | pthorpe92</p>
+<p><strong>keywords:</strong> database internals, storage engines, sql</p>
+<p><strong>comment:</strong> Introduction to database internals for programmers who already know SQL and some systems programming. Explains common terminology and where to start learning how databases are built.</p>
+<p><strong>info:</strong> blog | 2026-03-22</p>
+<br class="small-break">
+<p><a href="https://planetscale.com/blog/the-problem-with-using-a-uuid-primary-key-in-mysql">The Problem with Using a UUID Primary Key in MySQL</a> | Brian Morrison II</p>
+<p><strong>keywords:</strong> mysql, uuid, primary key, database index</p>
+<p><strong>comment:</strong> Explains UUID variants and the storage and insertion costs of using them as MySQL primary keys. Discusses ordered UUIDs and alternative representations.</p>
+<p><strong>info:</strong> blog | 2024-03-19</p>
+<br class="small-break">
+<p><a href="https://vondra.me/posts/tuning-aio-in-postgresql-18/">Tuning AIO in PostgreSQL 18</a> | Tomas Vondra</p>
+<p><strong>keywords:</strong> postgresql, async io, io_uring, performance tuning</p>
+<p><strong>comment:</strong> Discusses settings and tradeoffs for PostgreSQL 18&#x27;s asynchronous I/O. Explains why useful tuning depends on the workload and storage system.</p>
+<p><strong>info:</strong> blog | 2025-09-24</p>
+<br class="small-break">
+<p><a href="https://diljitpr.net/blog-post-postgresql-dlq.html">Using PostgreSQL as a Dead Letter Queue for Event-Driven Systems</a> | Diljit</p>
+<p><strong>keywords:</strong> postgresql, kafka, dead letter queue, retries</p>
+<p><strong>comment:</strong> Case study on storing failed Kafka events in PostgreSQL for inspection and replay. Shows a schema and retry workflow that can be queried with SQL.</p>
+<p><strong>info:</strong> blog | 2025-12-25</p>
+<br class="small-break">
+<p><a href="https://www.uber.com/in/en/blog/postgres-to-mysql-migration/">Why Uber Engineering Switched from Postgres to MySQL</a> | Evan Klitzke</p>
+<p><strong>keywords:</strong> postgresql, mysql, replication, database internals</p>
+<p><strong>comment:</strong> Explains Uber&#x27;s migration from Postgres to MySQL through differences in storage, indexing and replication. The discussion is based on their experience with Postgres 9.2.</p>
+<p><strong>info:</strong> blog | 2016-07-26</p>
 <br class="small-break">
 <br class="small-break">
 <h1 id="deep-learning">Deep Learning</h1>
 <p><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization">A Visual Guide to Quantization</a> | Maarten Grootendorst</p>
 <p><strong>keywords:</strong> deep learning, quantization</p>
 <p><strong>comment:</strong> The website provides very helpful visuals to understand quantization, which is often used for LLMs to run on less capable hardware.</p>
-<p><strong>info:</strong> blog | 2024-07-22 00:00:00</p>
+<p><strong>info:</strong> blog | 2024-07-22</p>
 <br class="small-break">
 <p><a href="https://perceptron.blog/defusing-diffusion/">Defusing Diffusion Models</a> | Paweł A. Pierzchlewicz</p>
 <p><strong>keywords:</strong> diffusion models, math</p>
 <p><strong>comment:</strong> Introduction to diffusion model maths with very nice visualizations.</p>
 <p><strong>info:</strong> blog | 2023-02-14</p>
+<br class="small-break">
+<p><a href="https://arxiv.org/abs/2212.12794">GraphCast: Learning skillful medium-range global weather forecasting</a> | Remi Lam et al.</p>
+<p><strong>keywords:</strong> deep learning, weather forecasting, graph neural networks</p>
+<p><strong>comment:</strong> Research paper on learning global weather forecasts from reanalysis data. Compares GraphCast with numerical forecasting systems and evaluates predictions of extreme weather.</p>
+<p><strong>info:</strong> research paper | 2022-12-24</p>
 <br class="small-break">
 <p><a href="https://theaisummer.com/diffusion-models/">How diffusion models work: the math from scratch</a> | Sergios Karagiannakos, Nikolas Adaloglou</p>
 <p><strong>keywords:</strong> diffusion models, math</p>
@@ -48,15 +139,75 @@
 <p><strong>comment:</strong> Introduction to diffusion models with a decent chunk of visualizations and sources.</p>
 <p><strong>info:</strong> blog | 2023-07-20</p>
 <br class="small-break">
+<p><a href="https://x.com/jon_barron/status/1909393003892097178">Three generations of radiance fields</a> | Jon Barron</p>
+<p><strong>keywords:</strong> nerf, radiance fields, gaussian splatting, 3d graphics</p>
+<p><strong>comment:</strong> Thread based on a 3DV keynote, comparing neural radiance fields, voxel grids and Gaussian splatting. Discusses the tradeoffs between rendering speed, model size and learned representations.</p>
+<p><strong>info:</strong> social media | 2025-04-07</p>
+<br class="small-break">
 <br class="small-break">
 <h1 id="distributed-systems">Distributed Systems</h1>
+<p><a href="https://www.redpanda.com/blog/best-practices-building-fintech-systems">5 best practices for building scalable FinTech systems</a> | Dunith Danushka</p>
+<p><strong>keywords:</strong> fintech, event sourcing, cqrs, microservices, event streaming</p>
+<p><strong>comment:</strong> Discusses architectural patterns for financial technology systems, including event-driven communication, event sourcing and materialized views. Uses examples to explain when each pattern helps.</p>
+<p><strong>info:</strong> blog | 2023-08-17</p>
+<br class="small-break">
+<p><a href="https://github.com/aphyr/distsys-class">An Introduction to Distributed Systems</a> | Kyle Kingsbury</p>
+<p><strong>keywords:</strong> distributed systems, consensus, fault tolerance, consistency</p>
+<p><strong>comment:</strong> Lecture materials on distributed systems fundamentals, algorithms and practical production concerns. Includes discussion topics and optional lab work.</p>
+<p><strong>info:</strong> course</p>
+<br class="small-break">
+<p><a href="https://dev.to/geewee/azure-event-hubs-are-not-queues-7i9">Azure Event Hubs Are Not Queues</a> | Gustav Wengel</p>
+<p><strong>keywords:</strong> azure, event hubs, message queue, event streaming</p>
+<p><strong>comment:</strong> Explains how partitions, checkpoints and message ordering make Event Hubs different from a task queue. Useful when choosing how services should exchange messages.</p>
+<p><strong>info:</strong> blog | 2021-01-13</p>
+<br class="small-break">
+<p><a href="https://www.confluent.io/blog/kafka-fastest-messaging-system/">Benchmarking RabbitMQ vs Kafka vs Pulsar Performance</a> | Vinoth Chandar</p>
+<p><strong>keywords:</strong> kafka, rabbitmq, pulsar, benchmarking, latency</p>
+<p><strong>comment:</strong> Confluent&#x27;s comparison of throughput and tail latency across three messaging systems. Includes benchmark configurations and discusses the tradeoffs behind the measurements.</p>
+<p><strong>info:</strong> blog | 2020-08-21</p>
+<br class="small-break">
+<p><a href="https://newsletter.pragmaticengineer.com/p/bluesky">Building Bluesky: a Distributed Social Network</a> | Gergely Orosz, Elin Nilsson</p>
+<p><strong>keywords:</strong> bluesky, distributed systems, social network, infrastructure</p>
+<p><strong>comment:</strong> Engineering case study on Bluesky&#x27;s architecture and scaling decisions. Discusses decentralized social networking, the AT Protocol and moving infrastructure off AWS.</p>
+<p><strong>info:</strong> blog | 2024-04-23</p>
+<br class="small-break">
+<p><a href="http://www.distributedsystemscourse.com/">Distributed Systems Course</a> | Chris Colohan</p>
+<p><strong>keywords:</strong> distributed systems, consensus, replication, fault tolerance</p>
+<p><strong>comment:</strong> Free introductory course taught through short videos. Covers the ideas needed to design and reason about systems that run across multiple machines.</p>
+<p><strong>info:</strong> course</p>
+<br class="small-break">
+<p><a href="https://www.rabbitmq.com/docs/compare/kafka">RabbitMQ vs. Apache Kafka</a> | RabbitMQ team</p>
+<p><strong>keywords:</strong> rabbitmq, kafka, message queue, event streaming</p>
+<p><strong>comment:</strong> Comparison by the RabbitMQ team covering queues, streams, delivery guarantees and operational tradeoffs. Helpful for understanding where the two systems overlap and differ.</p>
+<p><strong>info:</strong> documentation</p>
+<br class="small-break">
+<p><a href="https://planetscale.com/blog/the-feedback-loops-behind-kubernetes">The feedback loops behind Kubernetes</a> | Fatih Arslan</p>
+<p><strong>keywords:</strong> kubernetes, operators, control theory, postgresql</p>
+<p><strong>comment:</strong> Builds up the idea of a Kubernetes operator by first managing a database by hand. Connects reconciliation, queues and retries to the feedback loops behind self-healing systems.</p>
+<p><strong>info:</strong> blog | 2026-06-16</p>
+<br class="small-break">
 <p><a href="https://jack-vanlightly.com/analyses/2024/12/2/verifying-kafka-transactions-diary-entry-1-a-first-step">Verifying Kafka transactions</a> | Jack Vanlightly</p>
 <p><strong>keywords:</strong> distributed systems, kafka</p>
 <p><strong>comment:</strong> Blog series discusses how one might try to formally verify Kafka transactions using TLA+</p>
 <p><strong>info:</strong> blog | 2024-12-02</p>
 <br class="small-break">
+<p><a href="https://jack-vanlightly.com/analyses/2024/12/3/verifying-kafka-transactions-diary-entry-2-writing-an-initial-tla-spec">Verifying Kafka transactions: Writing an initial TLA+ spec</a> | Jack Vanlightly</p>
+<p><strong>keywords:</strong> kafka, tla+, formal verification, transactions</p>
+<p><strong>comment:</strong> Second entry in a series on formally modeling Kafka transactions. Explains how to represent actors, communication and liveness properties in an initial TLA+ specification.</p>
+<p><strong>info:</strong> blog | 2024-12-03</p>
+<br class="small-break">
+<p><a href="https://sushantdhiman.dev/blog/how-kafka-stores-messages-internally/">Why Is Kafka So Fast?</a> | Sushant Dhiman</p>
+<p><strong>keywords:</strong> kafka, commit log, storage, page cache, throughput</p>
+<p><strong>comment:</strong> Explains how Kafka stores messages in partition logs and index files. Connects sequential writes, batching and operating-system facilities to its throughput.</p>
+<p><strong>info:</strong> blog | 2026-03-11</p>
+<br class="small-break">
 <br class="small-break">
 <h1 id="finance-and-monetary-system">Finance and Monetary System</h1>
+<p><a href="https://initiative.princeton.edu/2026-macrofinance-online-summer-school/">2026 Macrofinance Online Summer School</a> | Princeton Initiative</p>
+<p><strong>keywords:</strong> macrofinance, monetary economics, continuous time, exorbitant privilege</p>
+<p><strong>comment:</strong> Lecture collection on continuous-time models in macroeconomics and finance, with slides and problem sets. Includes a two-country safe-asset model of exorbitant privilege.</p>
+<p><strong>info:</strong> course | 2026-05-19</p>
+<br class="small-break">
 <p><a href="https://www.hudsonbaycapital.com/documents/FG/hudsonbay/research/635102_Activist_Treasury_Issuance_-_Hudson_Bay_Capital_Research.pdf">Activist Treasury Issuance</a> | Hudson Bay Capital</p>
 <p><strong>keywords:</strong> monetary policy, quantitative tightening, treasury issuance</p>
 <p><strong>comment:</strong> The report outlines mechanisms how adjusting the maturity profile of the treasury’s issuance could counteract the quantitative tightening efforts, thereby limiting the expected downside in the near term</p>
@@ -67,26 +218,36 @@
 <p><strong>comment:</strong> Interactive and code based explanation of the Silicon Valley Bank failure.</p>
 <p><strong>info:</strong> python google colab notebook</p>
 <br class="small-break">
-<p><a href="https://www.youtube.com/watch?v=wp1j11cmHbk">Dirk Ehnts über Staatsschulden & die Modern Monetary Theory</a> | Jung & Naiv</p>
+<p><a href="https://www.youtube.com/watch?v=wp1j11cmHbk">Dirk Ehnts über Staatsschulden &amp; die Modern Monetary Theory</a> | Jung &amp; Naiv</p>
 <p><strong>keywords:</strong> monetary policy, government deficit, modern monetary theory</p>
 <p><strong>comment:</strong> Dirk Ehnts is an advocate of modern monetary policy (MMT). In most cases I personally disagree with the assessments from advocates of the MMT school. However, I still find it interesting and valuable to follow the discussion and then come up with arguments as to why I disagree and would not recommend to follow the policy implications. Certainly the polar opposite to the lecture by Lars Feld.</p>
 <p><strong>info:</strong> youtube | 2023-11-29</p>
 <br class="small-break">
-<p><a href="https://www.bundestag.de/resource/blob/935936/4cb387b41e6fce9a1840f139a4c84b29/WD-4-113-22-pdf-data.pdf">Modern Monetary Theory – An Overview</a></p>
+<p><a href="https://www.bundestag.de/resource/blob/935936/4cb387b41e6fce9a1840f139a4c84b29/WD-4-113-22-pdf-data.pdf">Modern Monetary Theory – An Overview</a> | Wissenschaftliche Dienste des Deutschen Bundestages</p>
 <p><strong>keywords:</strong> monetary policy, government deficit, modern monetary theory</p>
 <p><strong>comment:</strong> Report from the German Bundestag that lays our major points of criticism regarding the practical application of Modern Monetary Theory.</p>
-<p><strong>info:</strong> report | 2023-01-27 00:00:00</p>
+<p><strong>info:</strong> report | 2023-01-27</p>
 <br class="small-break">
 <p><a href="https://www.ecb.europa.eu/press/key/date/2023/html/ecb.sp230925_1~7ad8ef22e2.en.html">Money still matters for monetary policy presentation by Isabel Schnabel (ECB)</a> | Isabel Schnabel (ECB)</p>
 <p><strong>keywords:</strong> inflation, money supply, macroeconomics, monetary policy</p>
 <p><strong>comment:</strong> After the recent decade of low inflation and nominal interest rates before covid, I thought it was quite interesting to read the view by the ECB on the inflation surge. Especially since it was argued in different outlets (talk shows, news papers, agencies) that the inflation was primarily a supply side shock, this analysis from the ECB seems quite balanced and acknowledges the potential inflationary pressure, depending on the regime a sovereign state is in.</p>
 <p><strong>info:</strong> blog | 2023-09-25</p>
 <br class="small-break">
+<p><a href="https://www.bis.org/publications/project-spectrum-using-generative-ai-enhance-inflation-nowcasting">Project Spectrum: using generative AI to enhance inflation nowcasting</a> | BIS Innovation Hub, Deutsche Bundesbank, European Central Bank</p>
+<p><strong>keywords:</strong> inflation, nowcasting, text embeddings, machine learning</p>
+<p><strong>comment:</strong> Report on classifying millions of product descriptions for inflation analysis. Combines text embeddings with conventional machine learning and compares the costs with prompting large language models.</p>
+<p><strong>info:</strong> research report | 2026-02-17</p>
+<br class="small-break">
+<p><a href="https://www.dallasfed.org/research/papers/2026/wp2620">Structural Estimation with Unstructured Data</a> | Sara Casella, Jesús Fernández-Villaverde, Stephen Hansen, Ryohei Oishi, Minchul Shin</p>
+<p><strong>keywords:</strong> monetary policy, dsge, text analysis, bayesian estimation</p>
+<p><strong>comment:</strong> Uses text from FOMC transcripts in the estimation of a macroeconomic model. Discusses how unstructured data can help distinguish monetary policy shocks from systematic policy responses.</p>
+<p><strong>info:</strong> research paper | 2026-07-31</p>
+<br class="small-break">
 <p><a href="https://www.ecb.europa.eu/press/key/date/2024/html/ecb.sp240528~a4f151497d.en.html">The benefits and costs of asset purchases</a> | Isabel Schnabel (ECB)</p>
 <p><strong>keywords:</strong> monetary policy</p>
-<p><strong>info:</strong> speech transcript | 2024-05-28 00:00:00</p>
+<p><strong>info:</strong> speech transcript | 2024-05-28</p>
 <br class="small-break">
-<p><a href="https://www.youtube.com/watch?v=n1jhoU9Mp_U">Why governments are 'addicted' to debt</a> | Financial Times</p>
+<p><a href="https://www.youtube.com/watch?v=n1jhoU9Mp_U">Why governments are &#x27;addicted&#x27; to debt</a> | Financial Times</p>
 <p><strong>keywords:</strong> debt, government debt, inflation</p>
 <p><strong>comment:</strong> Collection of different perspectives on rising government debt in times where governments can no longer count on extremely low bond yields.</p>
 <p><strong>info:</strong> youtube | 2025-03-27</p>
@@ -98,6 +259,31 @@
 <br class="small-break">
 <br class="small-break">
 <h1 id="machine-learning-and-statistics">Machine Learning and Statistics</h1>
+<p><a href="https://mlu-explain.github.io/decision-tree/">Decision Trees</a> | Jared Wilber, Lucía Santamaría</p>
+<p><strong>keywords:</strong> decision tree, entropy, information gain, visualization</p>
+<p><strong>comment:</strong> Visual introduction to decision trees that builds a classifier step by step. Explains how splits are chosen and why growing a tree too far leads to overfitting.</p>
+<p><strong>info:</strong> web app</p>
+<br class="small-break">
+<p><a href="https://www.byhand.ai/p/28-discrete-fourier-transform">Discrete Fourier Transform by Hand</a> | Tom Yeh</p>
+<p><strong>keywords:</strong> fourier transform, signal processing, matrix multiplication</p>
+<p><strong>comment:</strong> Hands-on introduction to the discrete Fourier transform through matrix multiplication. The full exercise is behind a subscription.</p>
+<p><strong>info:</strong> blog | 2024-06-24</p>
+<br class="small-break">
+<p><a href="https://mlip-cmu.github.io/book/index.html">Machine Learning in Production: From Models to Products</a> | Christian Kästner</p>
+<p><strong>keywords:</strong> machine learning, mlops, deployment, testing, software engineering</p>
+<p><strong>comment:</strong> Book on turning machine learning models into maintainable software products. Covers design, testing, deployment, operations and responsible AI throughout the lifecycle.</p>
+<p><strong>info:</strong> book | 2025-04-08</p>
+<br class="small-break">
+<p><a href="https://arxiv.org/abs/2510.12403">Robot Learning: A Tutorial</a> | Francesco Capuano, Caroline Pascal, Adil Zouitine, Thomas Wolf, Michel Aractingi</p>
+<p><strong>keywords:</strong> robotics, reinforcement learning, imitation learning, lerobot</p>
+<p><strong>comment:</strong> Tutorial spanning reinforcement learning, behavioral cloning and language-conditioned robot policies. Includes practical examples using Hugging Face&#x27;s LeRobot library.</p>
+<p><strong>info:</strong> research paper | 2025-10-14</p>
+<br class="small-break">
+<p><a href="https://github.com/ruvnet/RuView">RuView (formerly WiFi DensePose)</a> | ruvnet</p>
+<p><strong>keywords:</strong> wifi sensing, channel state information, pose estimation</p>
+<p><strong>comment:</strong> Open-source WiFi sensing project that uses channel state information to infer presence and movement. The repository describes camera-free sensing experiments and integrations.</p>
+<p><strong>info:</strong> github</p>
+<br class="small-break">
 <p><a href="https://www.youtube.com/watch?v=8qzVV7eEiaI">Science as Amateur Software Development</a> | Richard McElreath</p>
 <p><strong>keywords:</strong> bayesian statistics, statistical inference, scientific research</p>
 <p><strong>comment:</strong> Talk by Richard McElreath (highly recommended content in general) about the importance of software development in science.</p>
@@ -113,11 +299,16 @@
 <p><strong>comment:</strong> Python library to compute matrix profile. Represent time series as nearest neighbor distance of a sliding window. Can be used to represent a time series and identify outliers.</p>
 <p><strong>info:</strong> docs</p>
 <br class="small-break">
+<p><a href="https://github.com/xai-org/x-algorithm">X For You Feed Algorithm</a> | xAI</p>
+<p><strong>keywords:</strong> recommendation system, ranking, transformers, social network</p>
+<p><strong>comment:</strong> Source code for the retrieval, filtering and ranking pipeline behind X&#x27;s For You feed. Describes how a transformer model scores candidate posts.</p>
+<p><strong>info:</strong> github</p>
+<br class="small-break">
 <br class="small-break">
 <h1 id="natural-language-processing-and-llms">Natural Language Processing and LLMs</h1>
 <p><a href="https://maartengr.github.io/BERTopic/index.html">BERTopic</a> | Maarten Grootendorst</p>
 <p><strong>keywords:</strong> large language model, topic modeling, clustering</p>
-<p><strong>comment:</strong> Topic mining library based on BERT and c-TF-IDF. Haven't used it myself but looks very promising.</p>
+<p><strong>comment:</strong> Topic mining library based on BERT and c-TF-IDF. Haven&#x27;t used it myself but looks very promising.</p>
 <p><strong>info:</strong> library</p>
 <br class="small-break">
 <p><a href="https://chunkviz.up.railway.app/">Chunking Visualizer for RAG</a></p>
@@ -130,21 +321,52 @@
 <p><strong>comment:</strong> Insanely cool visualization of the dimensions of the matrices in a transformer model. Together with the tutorial videos by Karpathy really helps to create a good intution for the structure of LLMs.</p>
 <p><strong>info:</strong> web app</p>
 <br class="small-break">
+<p><a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">LLM Wiki</a> | Andrej Karpathy</p>
+<p><strong>keywords:</strong> llm, knowledge management, rag, markdown</p>
+<p><strong>comment:</strong> Outlines a workflow where an LLM maintains an interlinked Markdown wiki from source documents. Explores how accumulated knowledge can support later questions and synthesis.</p>
+<p><strong>info:</strong> github | 2026-04-04</p>
+<br class="small-break">
+<p><a href="https://github.com/shoestringinc/makemore-rs">makemore-rs</a> | shoestringinc</p>
+<p><strong>keywords:</strong> rust, language model, neural network, karpathy</p>
+<p><strong>comment:</strong> Rust implementation of Andrej Karpathy&#x27;s character-level language-model exercises. Organizes notebook-style experiments as Rust modules and functions.</p>
+<p><strong>info:</strong> github</p>
+<br class="small-break">
 <p><a href="https://www.youtube.com/watch?v=oa82yoJ6zYc">RAG over complex PDFs</a></p>
 <p><strong>keywords:</strong> natural language processing, large language model, evaluation</p>
 <p><strong>comment:</strong> Goes into detail how to set up a python app to perform retrieval augmented generation (RAG) over complex PDFs.</p>
 <p><strong>info:</strong> youtube | 2023-12-07</p>
 <br class="small-break">
-<p><a href="lucasb.eyer.be/transformer">Transformer Slide Deck</a> | Lucas Beyer (Google Deepmind)</p>
+<p><a href="http://cs336.stanford.edu/spring2025/">Stanford CS336: Language Modeling from Scratch</a> | Tatsunori Hashimoto, Percy Liang</p>
+<p><strong>keywords:</strong> llm, transformers, training, scaling laws, evaluation</p>
+<p><strong>comment:</strong> Course on building language models from scratch, from data preparation and transformer implementation to training, evaluation and alignment. Includes lectures and programming assignments.</p>
+<p><strong>info:</strong> course | 2025</p>
+<br class="small-break">
+<p><a href="https://lucasb.eyer.be/transformer">Transformer Slide Deck</a> | Lucas Beyer (Google Deepmind)</p>
 <p><strong>keywords:</strong> natural language processing, large language model</p>
 <p><strong>comment:</strong> Nice slide deck on the transformer logic.</p>
 <p><strong>info:</strong> powerpoint</p>
 <br class="small-break">
+<p><a href="https://facebookresearch.github.io/wybecoder/">WybeCoder: Verified Imperative Code Generation</a> | Fabian Gloeckle et al.</p>
+<p><strong>keywords:</strong> llm, code generation, formal verification, lean, smt</p>
+<p><strong>comment:</strong> Research project that generates imperative code together with invariants and proofs. Combines SMT solvers and Lean to verify code and refine unsuccessful attempts.</p>
+<p><strong>info:</strong> research paper | 2026</p>
+<br class="small-break">
 <br class="small-break">
 <h1 id="python">Python</h1>
-<p><a href="https://reinforcedknowledge.com/a-comprehensive-guide-to-python-project-management-and-packaging-concepts-illustrated-with-uv-part-i/">A comprehensive guide to python project management</a></p>
+<p><a href="https://reinforcedknowledge.com/posts/a-comprehensive-guide-to-python-project-management-and-packaging-concepts-illustrated-with-uv-part-i/">A comprehensive guide to python project management</a> | Reinforced Knowledge</p>
+<p><strong>keywords:</strong> python, uv, packaging, pyproject.toml, dependency management</p>
 <p><strong>comment:</strong> Blog on python project management that includes the uv library</p>
-<p><strong>info:</strong> blog</p>
+<p><strong>info:</strong> blog | 2024-11-06</p>
+<br class="small-break">
+<p><a href="https://mergify.com/blog/await-is-not-a-context-switch-understanding-pythons-coroutines-vs-tasks">await Is Not a Context Switch: Understanding Python&#x27;s Coroutines vs Tasks</a> | Mehdi Abaakouk</p>
+<p><strong>keywords:</strong> python, asyncio, coroutines, concurrency</p>
+<p><strong>comment:</strong> Explains the difference between awaiting a coroutine and scheduling a task. Discusses when execution yields and what this means for shared state and locking.</p>
+<p><strong>info:</strong> blog | 2025-11-25</p>
+<br class="small-break">
+<p><a href="https://github.com/osprey-oss/cookiecutter-uv">cookiecutter-uv</a> | Osprey OSS contributors</p>
+<p><strong>keywords:</strong> python, uv, project template, testing, packaging</p>
+<p><strong>comment:</strong> Cookiecutter template for Python projects using uv. Includes testing, linting, documentation, release automation and development-environment configuration.</p>
+<p><strong>info:</strong> github</p>
 <br class="small-break">
 <p><a href="https://lucumr.pocoo.org/2025/7/26/virtual-threads/">From Async/Await to Virtual Threads</a> | Armin Ronacher</p>
 <p><strong>keywords:</strong> python</p>
@@ -156,48 +378,91 @@
 <p><strong>comment:</strong> Interactive web app that shows all the things that can go wrong with f strings in Python.</p>
 <p><strong>info:</strong> web app | 2025-07-19</p>
 <br class="small-break">
-<p><a href="https://kobzol.github.io/rust/python/2023/05/20/writing-python-like-its-rust.html">Writing Python like it's Rust</a> | Kobzol</p>
+<p><a href="https://www.saaspegasus.com/guides/modern-javascript-for-django-developers/">Modern JavaScript for Django Developers</a> | SaaS Pegasus</p>
+<p><strong>keywords:</strong> python, django, javascript, react, htmx</p>
+<p><strong>comment:</strong> Guide series on integrating modern frontend tools with Django. Covers project organization, build tooling, React and lighter approaches using HTMX and Alpine.js.</p>
+<p><strong>info:</strong> website</p>
+<br class="small-break">
+<p><a href="https://lucumr.pocoo.org/2024/11/18/threads-beat-async-await/">Playground Wisdom: Threads Beat Async/Await</a> | Armin Ronacher</p>
+<p><strong>keywords:</strong> python, async, threads, backpressure, concurrency</p>
+<p><strong>comment:</strong> Discusses the difficulties of async/await APIs, especially function coloring and backpressure. Makes the case for simpler threading abstractions.</p>
+<p><strong>info:</strong> blog | 2024-11-18</p>
+<br class="small-break">
+<p><a href="https://mkennedy.codes/posts/python-numbers-every-programmer-should-know/">Python Numbers Every Programmer Should Know</a> | Michael Kennedy</p>
+<p><strong>keywords:</strong> python, performance, latency, memory, benchmarking</p>
+<p><strong>comment:</strong> Collection of measured timing and memory costs for Python operations and libraries. Includes benchmark code and comparisons that help put performance choices in context.</p>
+<p><strong>info:</strong> blog | 2025-12-31</p>
+<br class="small-break">
+<p><a href="https://kobzol.github.io/rust/python/2023/05/20/writing-python-like-its-rust.html">Writing Python like it&#x27;s Rust</a> | Kobzol</p>
 <p><strong>keywords:</strong> python, rust</p>
 <p><strong>comment:</strong> Describes what the author has learned from using Rust and how that informs the designs how he writes Python code. Interesting in terms of reliability and making code more reliable.</p>
 <p><strong>info:</strong> blog | 2023-05-20</p>
 <br class="small-break">
 <br class="small-break">
 <h1 id="rust">Rust</h1>
-<p><a href="https://www.techtalksweekly.io/p/100-most-watched-rust-talks-of-2024">100 Most Watched Rust Talks Of 2024</a></p>
+<p><a href="https://www.techtalksweekly.io/p/100-most-watched-rust-talks-of-2024">100 Most Watched Rust Talks Of 2024</a> | Tech Talks Weekly</p>
 <p><strong>keywords:</strong> rust, conference</p>
 <p><strong>comment:</strong> Huge collection of very interesting Rust talks. Spoiler: I did not watch all of them :-)</p>
 <p><strong>info:</strong> blog | 2025-03-24</p>
 <br class="small-break">
-<p><a href="https://blog.0xshadow.dev/posts/backend-engineering-with-axum/axum-introduction/">Axum Back Series – Introduction</a></p>
+<p><a href="https://os.phil-opp.com/async-await/">Async/Await: Writing an OS in Rust</a> | Philipp Oppermann</p>
+<p><strong>keywords:</strong> rust, async, futures, pinning, operating system</p>
+<p><strong>comment:</strong> Explains futures, state machines, pinning and wakers by adding cooperative multitasking to a small Rust kernel. Includes an executor and asynchronous keyboard input.</p>
+<p><strong>info:</strong> blog | 2020-03-27</p>
+<br class="small-break">
+<p><a href="https://blog.0xshadow.dev/posts/backend-engineering-with-axum/axum-introduction/">Axum Back Series – Introduction</a> | 0xshadow</p>
 <p><strong>keywords:</strong> rust, web server</p>
 <p><strong>comment:</strong> Tutorial for Axum, web server form Tokio team</p>
+<p><strong>info:</strong> blog | 2025-09-08</p>
+<br class="small-break">
+<p><a href="https://blog.0xshadow.dev/posts/backend-engineering-with-axum/axum-jwt-access-token/">Axum Backend Series: Implement JWT Access Token</a> | 0xshadow</p>
+<p><strong>keywords:</strong> rust, axum, jwt, authentication</p>
+<p><strong>comment:</strong> Walkthrough of registration, login and protected routes in Axum. Explains JWT access tokens and implements password hashing and authentication middleware.</p>
+<p><strong>info:</strong> blog | 2025-09-27</p>
 <br class="small-break">
 <p><a href="https://steveklabnik.com/">Blog by prominent Rust developer Steve Klabnik</a> | Steve Klabnik</p>
 <p><strong>keywords:</strong> rust</p>
-<p><strong>comment:</strong> Blog by prominent Developer in the Rust space. Post include “Does unsafe undermine Rust’s guarantees?” or “When should I use String vs &str?” and many others. Definitely worth it to check it out.</p>
+<p><strong>comment:</strong> Blog by prominent Developer in the Rust space. Post include “Does unsafe undermine Rust’s guarantees?” or “When should I use String vs &amp;str?” and many others. Definitely worth it to check it out.</p>
 <p><strong>info:</strong> blog</p>
 <br class="small-break">
 <p><a href="https://rustquant.dev/blog/limit-order-book/">Building a limit order book in Rust</a> | Jesús Flores</p>
 <p><strong>keywords:</strong> rust, trading</p>
 <p><strong>info:</strong> blog</p>
 <br class="small-break">
-<p><a href="https://rustcurious.com/elements/">Elements of Rust – Core Types and Traits</a></p>
+<p><a href="https://github.com/pawurb/channels-console">channels-console</a> | pawurb</p>
+<p><strong>keywords:</strong> rust, channels, tokio, observability, profiling</p>
+<p><strong>comment:</strong> Tool for inspecting Rust channels and streams in real time, including queue depth and throughput. Development has moved into the hotpath project.</p>
+<p><strong>info:</strong> library</p>
+<br class="small-break">
+<p><a href="https://rustcurious.com/elements/">Elements of Rust – Core Types and Traits</a> | Ben Williamson</p>
 <p><strong>keywords:</strong> rust, data types</p>
 <p><strong>comment:</strong> Structured overview of different types and traits</p>
+<p><strong>info:</strong> website | 2025</p>
 <br class="small-break">
-<p><a href="https://google.github.io/comprehensive-rust/index.html">Google Comprehensive Rust Tutorial</a></p>
+<p><a href="https://google.github.io/comprehensive-rust/index.html">Google Comprehensive Rust Tutorial</a> | Google Android team</p>
+<p><strong>keywords:</strong> rust, ownership, generics, async, embedded</p>
+<p><strong>comment:</strong> Free Rust course developed by Google&#x27;s Android team. Covers the language fundamentals and specialized topics including async and bare-metal development.</p>
+<p><strong>info:</strong> course</p>
 <br class="small-break">
 <p><a href="https://fractalfir.github.io/generated_html/rustc_codegen_clr_v0_2_2.html">Implementation of Rust panics in the standard library</a> | Michal Konstrubiec</p>
 <p><strong>keywords:</strong> rust, error handling</p>
 <p><strong>comment:</strong> Deep dive into implementation and use of panics in Rust.</p>
 <p><strong>info:</strong> blog | 2025-04-19</p>
 <br class="small-break">
-<p><a href="https://fasterthanli.me/articles/lies-we-tell-ourselves-to-keep-using-golang#:~:text=And%20so%20they%20didn%27t.%20They%20didn%27t%20design%20a%20language.%20It%20sorta%20just%20%22happened%22">Lies we tell ourselves to keep using Golang</a> | fasterthanlime</p>
+<p><a href="https://fasterthanli.me/articles/lies-we-tell-ourselves-to-keep-using-golang">Lies we tell ourselves to keep using Golang</a> | fasterthanlime</p>
 <p><strong>keywords:</strong> rust, go</p>
 <p><strong>comment:</strong> Interesting post on some differences between Rust and Go lang</p>
-<p><strong>info:</strong> blog</p>
+<p><strong>info:</strong> blog | 2022-04-29</p>
 <br class="small-break">
-<p><a href="https://dev.to/deepu105/rust-easy-modern-cross-platform-command-line-tools-to-supercharge-your-terminal-4dd3?comments_sort=oldest">Modern Rust CLI tools</a></p>
+<p><a href="https://github.com/microsoft/RustTraining/">Microsoft Rust Training</a> | Microsoft</p>
+<p><strong>keywords:</strong> rust, async, programming, training</p>
+<p><strong>comment:</strong> Collection of Rust training courses for different experience levels and programming backgrounds. Includes async Rust, advanced patterns and engineering practices.</p>
+<p><strong>info:</strong> course</p>
+<br class="small-break">
+<p><a href="https://dev.to/deepu105/rust-easy-modern-cross-platform-command-line-tools-to-supercharge-your-terminal-4dd3">Modern Rust CLI tools</a> | Deepu K Sasidharan</p>
+<p><strong>keywords:</strong> rust, command line, terminal, developer tools</p>
+<p><strong>comment:</strong> Overview of command-line tools written in Rust, with examples of alternatives to familiar Unix utilities and ways to improve a terminal workflow.</p>
+<p><strong>info:</strong> blog | 2022-11-07</p>
 <br class="small-break">
 <p><a href="https://fasterthanli.me/articles/my-ideal-rust-workflow">My Ideal Rust Workflow</a></p>
 <p><strong>keywords:</strong> rust</p>
@@ -207,20 +472,54 @@
 <p><a href="https://rustquant.dev/blog/nanosecond-precision-benchmarking-rust-hft/">Nanosecond precision benchmarking for HFT systems in Rust</a> | Jesús Flores</p>
 <p><strong>info:</strong> blog</p>
 <br class="small-break">
-<p><a href="1000os.seiya.me/en/">Operating System in 1,000 Lines</a></p>
+<p><a href="https://nnethercote.github.io">Nicholas Nethercote&#x27;s Blog</a> | Nicholas Nethercote</p>
+<p><strong>keywords:</strong> rust, compiler, performance, profiling</p>
+<p><strong>comment:</strong> Blog on systems software and performance, with recurring articles about speeding up the Rust compiler and reducing build times.</p>
+<p><strong>info:</strong> blog</p>
 <br class="small-break">
-<p><a href="https://johnbsmith.github.io/Informatik/Rust/Dateien/Rust-container-cheat-sheet.pdf">Rust container cheat sheet</a></p>
+<p><a href="https://github.com/launchbadge/realworld-axum-sqlx">RealWorld with Axum and SQLx</a> | Launchbadge</p>
+<p><strong>keywords:</strong> rust, axum, sqlx, postgresql, web development</p>
+<p><strong>comment:</strong> Example implementation of the RealWorld API in Rust using Axum, SQLx and PostgreSQL. Includes commentary on project structure and backend design choices.</p>
+<p><strong>info:</strong> github</p>
+<br class="small-break">
+<p><a href="https://mara.nl/atomics/building-locks.html">Rust Atomics and Locks: Building Our Own Locks</a> | Mara Bos</p>
+<p><strong>keywords:</strong> rust, atomics, mutex, condition variable, rwlock</p>
+<p><strong>comment:</strong> Book chapter that builds a mutex, condition variable and reader-writer lock in Rust. Starts with simple implementations and improves them using atomic wait and wake operations.</p>
+<p><strong>info:</strong> book</p>
+<br class="small-break">
+<p><a href="https://johnbsmith.github.io/Informatik/Rust/Dateien/Rust-container-cheat-sheet.pdf">Rust container cheat sheet</a> | Raph Levien</p>
+<p><strong>keywords:</strong> rust, memory layout, containers, ownership</p>
+<p><strong>comment:</strong> Visual cheat sheet showing the memory layout of common Rust containers, references and trait objects.</p>
+<p><strong>info:</strong> pdf | 2017-04-21</p>
 <br class="small-break">
 <p><a href="https://www.youtube.com/watch?v=R0dP-QR5wQo">Rust for Everyone</a> | Will Crichton</p>
 <p><strong>keywords:</strong> rust, ownership, traits</p>
 <p><strong>comment:</strong> Researcher  Will Crichton presents insights on working with and understanding Rust ownership and traits</p>
+<p><strong>info:</strong> youtube | 2025-08-27</p>
 <br class="small-break">
-<p><a href="https://nnethercote.github.io/perf-book/introduction.html">Rust Performance Book</a></p>
+<p><a href="https://nnethercote.github.io/perf-book/introduction.html">Rust Performance Book</a> | Nicholas Nethercote</p>
 <p><strong>keywords:</strong> rust, performance</p>
+<p><strong>comment:</strong> Practical techniques for improving Rust runtime performance, memory use, binary size and compile times. Includes examples from real projects.</p>
+<p><strong>info:</strong> book</p>
+<br class="small-break">
+<p><a href="https://plv.mpi-sws.org/rustbelt/">RustBelt: Logical Foundations for Safe Systems Programming</a> | Derek Dreyer and the RustBelt team</p>
+<p><strong>keywords:</strong> rust, formal verification, ownership, separation logic</p>
+<p><strong>comment:</strong> Research project on rigorous foundations for Rust&#x27;s safety guarantees. Links to work on ownership, unsafe code, concurrency and relaxed memory models.</p>
+<p><strong>info:</strong> website</p>
+<br class="small-break">
+<p><a href="https://rustquant.dev/blog/">RustQuant Blog</a> | Jesús Flores</p>
+<p><strong>keywords:</strong> rust, high frequency trading, performance, market microstructure</p>
+<p><strong>comment:</strong> Blog series on building trading systems in Rust. Covers limit order books, memory management, benchmarking and tail latency.</p>
+<p><strong>info:</strong> blog</p>
+<br class="small-break">
+<p><a href="https://nadrieril.github.io/blog/2025/12/21/the-algebra-of-loans-in-rust.html">The Algebra of Loans in Rust</a> | Nadri</p>
+<p><strong>keywords:</strong> rust, borrow checker, lifetimes, type system</p>
+<p><strong>comment:</strong> Organizes Rust borrowing rules and proposed reference types into tables of permitted operations. Explores how different kinds of loans interact.</p>
+<p><strong>info:</strong> blog | 2025-12-21</p>
 <br class="small-break">
 <p><a href="https://www.howtocodeit.com/articles/the-definitive-guide-to-rust-error-handling">The definitive guide to error handling in Rust</a> | Angus Morrison</p>
 <p><strong>keywords:</strong> rust, error handling</p>
-<p><strong>comment:</strong> If you see Box<dyn Error + Send + Sync + 'static> in Rust code and wonder what is going on, this blog can help to better understand it.</p>
+<p><strong>comment:</strong> If you see Box&lt;dyn Error + Send + Sync + &#x27;static&gt; in Rust code and wonder what is going on, this blog can help to better understand it.</p>
 <p><strong>info:</strong> blog</p>
 <br class="small-break">
 <p><a href="https://gendignoux.com/blog/2025/03/03/rust-interning-2000x.html">The power of interning: making a time series database 2000x smaller in Rust</a> | Guillaume Endignoux</p>
@@ -228,14 +527,25 @@
 <p><strong>comment:</strong> Discusses how the interning pattern can help to represent JSON data in a compressed way.</p>
 <p><strong>info:</strong> blog | 2025-03-03</p>
 <br class="small-break">
+<p><a href="https://steveklabnik.com/writing/thinking-like-a-compiler-places-and-values-in-rust/">Thinking like a compiler: places and values in Rust</a> | Steve Klabnik</p>
+<p><strong>keywords:</strong> rust, compiler, language semantics, references</p>
+<p><strong>comment:</strong> Explains Rust&#x27;s distinction between places and values through assignment and dereferencing. Useful for understanding how the compiler interprets expressions.</p>
+<p><strong>info:</strong> blog | 2025-04-07</p>
+<br class="small-break">
+<p><a href="https://developerlife.com/2026/08/22/to-async-or-not-to-async-rust-mcp-server/">To Async or Not to Async: Building a Rust MCP Server for rust-analyzer</a> | Nazmul Idris</p>
+<p><strong>keywords:</strong> rust, async, tokio, mcp, threads</p>
+<p><strong>comment:</strong> Explains why a rust-analyzer MCP server uses a synchronous three-thread pipeline. Discusses when ordinary threads are a good fit for process I/O and how this affects debugging and shutdown.</p>
+<p><strong>info:</strong> blog | 2026-08-22</p>
+<br class="small-break">
 <p><a href="https://www.youtube.com/watch?v=9qLACD9Bfbk">Type theory for busy engineers</a> | Niko Matsakis</p>
 <p><strong>keywords:</strong> rust, type theory</p>
+<p><strong>comment:</strong> Talk at RustNL 2024 introducing type-theory ideas for working engineers and connecting them to programming-language design.</p>
 <p><strong>info:</strong> youtube | 2024-06-04</p>
 <br class="small-break">
 <p><a href="https://www.joshmcguigan.com/blog/understanding-serde/">Understanding Serde</a> | Joshua Mcguigan</p>
 <p><strong>keywords:</strong> rust, serialization</p>
 <p><strong>comment:</strong> Deep dive into the widely used and integral Serde rust package</p>
-<p><strong>info:</strong> blog</p>
+<p><strong>info:</strong> blog | 2019-11-17</p>
 <br class="small-break">
 <p><a href="https://os.phil-opp.com/">Writing an OS in Rust</a> | Philipp Oppermann</p>
 <p><strong>keywords:</strong> rust, operating system</p>
@@ -249,56 +559,185 @@
 <br class="small-break">
 <br class="small-break">
 <h1 id="software-development">Software Development</h1>
-<p><a href="https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design">Best practices for RESTful web API design</a></p>
+<p><a href="https://cel.cs.brown.edu/blog/design-space-async-await/">A Design Space Exploration of Async/Await</a> | Gavin Gray, Shriram Krishnamurthi, Will Crichton</p>
+<p><strong>keywords:</strong> async, concurrency, programming languages</p>
+<p><strong>comment:</strong> Compares async/await across seven runtimes and explains why similar code can behave differently. Includes interactive examples and a paper on the underlying design choices.</p>
+<p><strong>info:</strong> blog</p>
+<br class="small-break">
+<p><a href="https://github.com/davepl/pdpsrc/blob/main/bsd/httpd/httpd.c">A simple HTTP server for 2.11BSD</a> | davepl</p>
+<p><strong>keywords:</strong> c, http, bsd, pdp11</p>
+<p><strong>comment:</strong> Compact C implementation of an HTTP server for 2.11BSD in a PDP-11 source collection. Shows request parsing, file handling and response generation.</p>
+<p><strong>info:</strong> github</p>
+<br class="small-break">
+<p><a href="https://lucumr.pocoo.org/2025/6/12/agentic-coding/">Agentic Coding Recommendations</a> | Armin Ronacher</p>
+<p><strong>keywords:</strong> ai coding, development workflow, testing, tooling</p>
+<p><strong>comment:</strong> Practical account of working with coding agents, covering task setup, tool design and review. Focuses on making an existing development workflow easier for agents to use.</p>
+<p><strong>info:</strong> blog | 2025-06-12</p>
+<br class="small-break">
+<p><a href="https://github.com/ashishps1/awesome-system-design-resources">Awesome System Design Resources</a> | Ashish Pratap Singh</p>
+<p><strong>keywords:</strong> system design, scalability, database, networking</p>
+<p><strong>comment:</strong> Collection of resources on system design fundamentals, architectural patterns and common tradeoffs. Covers topics from networking and caching to distributed systems.</p>
+<p><strong>info:</strong> github</p>
+<br class="small-break">
+<p><a href="https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design">Best practices for RESTful web API design</a> | Microsoft</p>
 <p><strong>keywords:</strong> api</p>
 <p><strong>comment:</strong> General best practices for RESTful API design by Microsoft.</p>
 <p><strong>info:</strong> documentation | 2025-05-08</p>
+<br class="small-break">
+<p><a href="https://www.brendangregg.com/blog/about.html">Brendan Gregg&#x27;s Blog</a> | Brendan Gregg</p>
+<p><strong>keywords:</strong> performance, linux, ebpf, profiling, flame graphs</p>
+<p><strong>comment:</strong> Blog on systems performance, with many resources on profiling, eBPF and flame graphs. A useful starting point for understanding where software spends its time.</p>
+<p><strong>info:</strong> blog</p>
 <br class="small-break">
 <p><a href="https://www.notion.com/de/blog/building-and-scaling-notions-data-lake">Building and scaling Notion’s data lake</a> | Notion Employees</p>
 <p><strong>keywords:</strong> data warehouse, postgres, spark, kafka</p>
 <p><strong>comment:</strong> The blog details the data architecture that notion uses and some key considerations related to it.</p>
 <p><strong>info:</strong> blog | 2024-07-01</p>
 <br class="small-break">
+<p><a href="https://www.youtube.com/watch?v=rUYP4C29yCw">Building reliable software in the age of agents</a> | Ron Minsky</p>
+<p><strong>keywords:</strong> ai coding, software reliability, testing, jane street</p>
+<p><strong>comment:</strong> Talk at Bug Bash 2026 about Jane Street&#x27;s approach to AI in software development. Discusses type systems, expect tests, code review and formal verification.</p>
+<p><strong>info:</strong> youtube | 2026-05-14</p>
+<br class="small-break">
+<p><a href="https://chipsandcheese.com">Chips and Cheese</a> | Chips and Cheese</p>
+<p><strong>keywords:</strong> computer hardware, cpu, gpu, architecture, performance</p>
+<p><strong>comment:</strong> Publication with detailed analysis of computer hardware and software, including CPU and GPU architecture.</p>
+<p><strong>info:</strong> blog</p>
+<br class="small-break">
 <p><a href="https://www.seas.upenn.edu/~cis1940/spring13/lectures.html">CIS 194 Introduction to Haskell</a> | Upenn</p>
 <p><strong>keywords:</strong> functional programming</p>
 <p><strong>comment:</strong> Lecture on Haskell and functional programming in general.</p>
 <p><strong>info:</strong> youtube | 2013-01-14</p>
+<br class="small-break">
+<p><a href="http://www.demarcken.org/carl/papers/ITA-software-travel-complexity/ITA-software-travel-complexity.pdf">Computational Complexity of Air Travel Planning</a> | Carl de Marcken</p>
+<p><strong>keywords:</strong> algorithms, computational complexity, airline pricing, optimization</p>
+<p><strong>comment:</strong> Annotated slides explaining why air-travel planning is a difficult computational problem. Introduces itinerary search and the complexity created by fares and pricing rules.</p>
+<p><strong>info:</strong> presentation | 2003</p>
 <br class="small-break">
 <p><a href="https://www.youtube.com/playlist?list=PL1y1iaEtjSYiiSGVlL1cHsXN_kvJOOhu-">CS 253 Web Security</a> | Stanford</p>
 <p><strong>keywords:</strong> web security, http</p>
 <p><strong>comment:</strong> Playlist for a full Stanford lecture on web security.</p>
 <p><strong>info:</strong> youtube | 2019-10-06</p>
 <br class="small-break">
+<p><a href="https://x.com/ChShersh/status/1762936397797667158">Dynamic linking is poor man&#x27;s microservices</a> | Dmitrii Kovanikov</p>
+<p><strong>keywords:</strong> dynamic linking, microservices, software architecture</p>
+<p><strong>comment:</strong> Short post and discussion drawing a comparison between dynamic linking and microservices.</p>
+<p><strong>info:</strong> social media | 2024-02-28</p>
+<br class="small-break">
+<p><a href="https://github.com/FFmpeg/asm-lessons">FFmpeg Assembly Language Lessons</a> | FFmpeg contributors</p>
+<p><strong>keywords:</strong> assembly, simd, c, performance</p>
+<p><strong>comment:</strong> Assembly-language lessons aimed at contributing optimized code to FFmpeg. Assumes familiarity with C and pointers.</p>
+<p><strong>info:</strong> course</p>
+<br class="small-break">
+<p><a href="https://nghiant3223.github.io/2025/05/29/fundamental_of_virtual_memory.html">Fundamental of Virtual Memory</a> | nghiant3223</p>
+<p><strong>keywords:</strong> virtual memory, paging, memory mapping, operating system</p>
+<p><strong>comment:</strong> Introduction to virtual memory, from fragmentation and paging to process address spaces. Covers stack and heap allocation and memory mapping.</p>
+<p><strong>info:</strong> blog | 2025-05-29</p>
+<br class="small-break">
+<p><a href="http://hdrhistogram.org/">HdrHistogram</a> | HdrHistogram contributors</p>
+<p><strong>keywords:</strong> histogram, latency, benchmarking, performance</p>
+<p><strong>comment:</strong> Library family for recording and analyzing measurements across a wide value range with controlled precision. Useful for latency distributions and percentile analysis.</p>
+<p><strong>info:</strong> library</p>
+<br class="small-break">
+<p><a href="https://planetscale.com/blog/io-devices-and-latency">IO devices and latency</a> | Ben Dicken</p>
+<p><strong>keywords:</strong> storage, io, latency, ssd, visualization</p>
+<p><strong>comment:</strong> Interactive tour of storage devices from tape and hard disks to SSDs. Explains how their design and the choice of local or network storage affect latency.</p>
+<p><strong>info:</strong> blog | 2025-03-13</p>
+<br class="small-break">
+<p><a href="https://mirrors.edge.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.2023.06.11a.pdf">Is Parallel Programming Hard, And, If So, What Can You Do About It?</a> | Paul E. McKenney (editor)</p>
+<p><strong>keywords:</strong> parallel programming, concurrency, synchronization, performance</p>
+<p><strong>comment:</strong> Book on practical parallel programming and how to reason about concurrent systems. Includes synchronization techniques, memory ordering and performance considerations.</p>
+<p><strong>info:</strong> book | 2023-06-11</p>
+<br class="small-break">
 <p><a href="https://www.youtube.com/watch?v=v1CmGbOGb2I">Jane Street: Why OCaml</a></p>
 <p><strong>keywords:</strong> functional programming, finance</p>
 <p><strong>comment:</strong> Talk by Jane Street (quant trading and market making) about why they use OCaml.</p>
 <p><strong>info:</strong> youtube | 2016-03-31</p>
 <br class="small-break">
+<p><a href="https://www.jj-vcs.dev/latest/">Jujutsu documentation</a> | Jujutsu contributors</p>
+<p><strong>keywords:</strong> version control, git, jujutsu</p>
+<p><strong>comment:</strong> Documentation for the jj version control system. Includes installation, tutorials and workflows for working with GitHub and Gerrit.</p>
+<p><strong>info:</strong> documentation</p>
+<br class="small-break">
 <p><a href="https://gist.github.com/jboner/2841832#file-latency-txt">Latency Numbers Every Programmer Should Know</a> | Originally Peter Norvig</p>
 <p><strong>keywords:</strong> latency, high performance</p>
+<p><strong>comment:</strong> Reference table comparing the approximate costs of cache access, memory, storage and networking. Useful for developing an intuition for performance bottlenecks.</p>
+<p><strong>info:</strong> github</p>
 <br class="small-break">
 <p><a href="https://www.rudderstack.com/blog/scaling-postgres-queue/">Lessons from scaling PostgreSQL queues to 100k events per second</a> | Aris Tzoumas</p>
 <p><strong>keywords:</strong> postgresql</p>
 <p><strong>comment:</strong> Outlines the challenges and they faced and potential fixes when trying to implement a high throughput queue in PostgreSQL.</p>
 <p><strong>info:</strong> blog | 2025-07-14</p>
 <br class="small-break">
+<p><a href="https://marp.app">Marp: Markdown Presentation Ecosystem</a> | Marp contributors</p>
+<p><strong>keywords:</strong> markdown, presentations, developer tools</p>
+<p><strong>comment:</strong> Tools for writing presentation slides in Markdown. Includes themes, a command-line interface and editor integration.</p>
+<p><strong>info:</strong> website</p>
+<br class="small-break">
 <p><a href="https://devonperoutky.super.site/blog-posts/mediocre-engineers-guide-to-https">Mediocre Engineer’s guide to HTTPS</a> | Devon Peroutky</p>
 <p><strong>keywords:</strong> http, web development</p>
 <p><strong>comment:</strong> Provides some nice visualizations on the http lifecycle</p>
 <p><strong>info:</strong> blog</p>
+<br class="small-break">
+<p><a href="https://digitalsociety.coop/posts/migrating-to-hetzner-cloud/">Migrating to Hetzner</a> | Digital Society</p>
+<p><strong>keywords:</strong> cloud, hetzner, aws, kubernetes, infrastructure</p>
+<p><strong>comment:</strong> Case study of moving workloads from AWS and DigitalOcean to Hetzner. Discusses the infrastructure choices behind lower costs and increased capacity.</p>
+<p><strong>info:</strong> blog | 2025-10-02</p>
+<br class="small-break">
+<p><a href="https://github.com/trimstray/nginx-admins-handbook">Nginx Admin&#x27;s Handbook</a> | trimstray</p>
+<p><strong>keywords:</strong> nginx, web server, performance, security</p>
+<p><strong>comment:</strong> Handbook of Nginx administration notes, configuration examples and troubleshooting resources. Includes material on performance tuning and security.</p>
+<p><strong>info:</strong> github</p>
+<br class="small-break">
+<p><a href="https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/#a-surprise-benefit-removing-go-statements-enables-new-features">Notes on structured concurrency, or: Go statement considered harmful</a> | Nathaniel J. Smith</p>
+<p><strong>keywords:</strong> structured concurrency, async, python, trio</p>
+<p><strong>comment:</strong> Explains how structured concurrency makes task lifetimes easier to reason about. Uses the analogy with structured control flow to discuss cancellation, cleanup and error handling.</p>
+<p><strong>info:</strong> blog | 2018-04-25</p>
 <br class="small-break">
 <p><a href="https://stack-auth.com/blog/oauth-from-first-principles">OAuth from First Principles</a></p>
 <p><strong>keywords:</strong> oauth, authorization</p>
 <p><strong>comment:</strong> Blog explains with visuals how oauth helps compared to a solution without it.</p>
 <p><strong>info:</strong> blog</p>
 <br class="small-break">
+<p><a href="https://1000os.seiya.me/en/">Operating System in 1,000 Lines</a> | Seiya Nuta</p>
+<p><strong>keywords:</strong> operating system, c, riscv, kernel</p>
+<p><strong>comment:</strong> Step-by-step guide to writing a small operating system in C. Covers context switching, paging, a shell, device drivers and debugging.</p>
+<p><strong>info:</strong> book</p>
+<br class="small-break">
+<p><a href="https://pages.cs.wisc.edu/~remzi/OSTEP/">Operating Systems: Three Easy Pieces</a> | Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau</p>
+<p><strong>keywords:</strong> operating system, virtualization, concurrency, persistence</p>
+<p><strong>comment:</strong> Free textbook organized around virtualization, concurrency and persistence. Explains CPU scheduling, memory management and file systems, with exercises and projects.</p>
+<p><strong>info:</strong> book</p>
+<br class="small-break">
+<p><a href="https://github.com/chenglou/pretext">Pretext</a> | Cheng Lou</p>
+<p><strong>keywords:</strong> javascript, typescript, text layout, browser performance</p>
+<p><strong>comment:</strong> Library for measuring and laying out multiline text without repeatedly triggering DOM layout. Supports browser text rendering across different writing systems.</p>
+<p><strong>info:</strong> library</p>
+<br class="small-break">
+<p><a href="https://planetscale.com/blog/processes-and-threads">Processes and Threads</a> | Ben Dicken</p>
+<p><strong>keywords:</strong> operating system, processes, threads, concurrency</p>
+<p><strong>comment:</strong> Interactive explanation of processes, threads and context switching. Connects these operating-system concepts to how databases handle connections and work.</p>
+<p><strong>info:</strong> blog | 2025-09-24</p>
+<br class="small-break">
 <p><a href="https://roadmap.sh/postgresql-dba">Roadmap.sh PostgreSQL</a></p>
 <p><strong>keywords:</strong> database, postgresql</p>
 <p><strong>comment:</strong> The website has a collection of roadmap diagrams to help learn about a variety of topics (databases, python, etc.) in a structured way.</p>
 <p><strong>info:</strong> website</p>
 <br class="small-break">
+<p><a href="https://martinfowler.com/articles/structured-prompt-driven/">Structured-Prompt-Driven Development (SPDD)</a> | Wei Zhang, Jessie Jie Xia</p>
+<p><strong>keywords:</strong> ai coding, prompts, software architecture, code review</p>
+<p><strong>comment:</strong> Describes a workflow that keeps structured prompts alongside code in version control. Uses a billing-system example to show how requirements, implementation and review fit together.</p>
+<p><strong>info:</strong> blog | 2026-04-28</p>
+<br class="small-break">
 <p><a href="https://asatarin.github.io/testing-distributed-systems/">Testing Distributed Systems</a> | Andrey Satarin</p>
 <p><strong>keywords:</strong> distributed systems, database</p>
+<p><strong>comment:</strong> Curated collection of resources on testing distributed systems. Covers formal methods, deterministic simulation, fault injection, fuzzing and production case studies.</p>
+<p><strong>info:</strong> website</p>
+<br class="small-break">
+<p><a href="http://mikehadlow.blogspot.com/2012/05/configuration-complexity-clock.html">The Configuration Complexity Clock</a> | Mike Hadlow</p>
+<p><strong>keywords:</strong> configuration, software architecture, complexity</p>
+<p><strong>comment:</strong> Describes how simple configuration can gradually grow into a programming language. A helpful perspective on the tradeoffs between hardcoded logic, configuration files and custom abstractions.</p>
+<p><strong>info:</strong> blog | 2012-05-07</p>
 <br class="small-break">
 <p><a href="https://johnholdun.com/apis/">The Elements of APIs</a> | John Holdun</p>
 <p><strong>keywords:</strong> web development, api design</p>
@@ -310,32 +749,102 @@
 <p><strong>comment:</strong> Gives an overview of postgresql database internals with nice visualizations.</p>
 <p><strong>info:</strong> blog</p>
 <br class="small-break">
+<p><a href="https://www.net.in.tum.de/fileadmin/TUM/NET/NET-2024-04-1/NET-2024-04-1_16.pdf">The Path of a Packet Through the Linux Kernel</a> | Alexander Stephan, Lars Wüstrich</p>
+<p><strong>keywords:</strong> linux, networking, tcp, udp, kernel</p>
+<p><strong>comment:</strong> Traces incoming and outgoing packets through the Linux 5.10.8 networking stack. Explains the important kernel functions and data structures for TCP and UDP over IPv4.</p>
+<p><strong>info:</strong> research paper | 2024-04</p>
+<br class="small-break">
+<p><a href="https://bhargav.dev/writing/VPS_Setup_and_Security_Checklist_A_Complete_Self_Hosting_Guide">VPS Setup and Security Checklist: Complete Self-Hosting Guide</a> | Bhargav</p>
+<p><strong>keywords:</strong> self hosting, vps, linux, security, deployment</p>
+<p><strong>comment:</strong> Practical checklist for setting up a VPS and a deployment workflow. Covers server updates, SSH access, firewall configuration and self-hosting tools.</p>
+<p><strong>info:</strong> blog | 2025-02-22</p>
+<br class="small-break">
 <p><a href="https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/">What Color is Your Function?</a> | Bob Nystrom</p>
 <p><strong>keywords:</strong> python, javascript, rust, async</p>
 <p><strong>comment:</strong> The blog discusses the issue of colored functions and the problems we encounter when trying to combine non-async and sync code.</p>
 <p><strong>info:</strong> blog | 2015-02-01</p>
 <br class="small-break">
+<p><a href="https://people.freebsd.org/~lstewart/articles/cpumemory.pdf">What Every Programmer Should Know About Memory</a> | Ulrich Drepper</p>
+<p><strong>keywords:</strong> memory, cpu cache, performance, linux</p>
+<p><strong>comment:</strong> Detailed explanation of memory hierarchies and CPU caches, with examples of how data layout and access patterns affect program performance.</p>
+<p><strong>info:</strong> research paper | 2007-11-21</p>
+<br class="small-break">
+<p><a href="https://fgiesen.wordpress.com/2016/08/07/why-do-cpus-have-multiple-cache-levels/">Why do CPUs have multiple cache levels?</a> | Fabian Giesen</p>
+<p><strong>keywords:</strong> cpu, cache, memory hierarchy, performance</p>
+<p><strong>comment:</strong> Explains why one large cache cannot replace a hierarchy of smaller and larger caches. Discusses the competing demands of latency, capacity, density and power.</p>
+<p><strong>info:</strong> blog | 2016-08-07</p>
+<br class="small-break">
+<p><a href="https://leandronsp.com/articles/you-dont-need-kafka-building-a-message-queue-with-only-two-unix-signals">You don&#x27;t need Kafka: Building a message queue with only two UNIX signals</a> | Leandro Proença</p>
+<p><strong>keywords:</strong> unix, signals, interprocess communication, ruby</p>
+<p><strong>comment:</strong> Builds a small message broker as an exercise in Unix signals and interprocess communication. Uses Ruby and bit operations to show how messages can move between processes.</p>
+<p><strong>info:</strong> blog | 2025-10-21</p>
+<br class="small-break">
+<p><a href="https://alfy.blog/2025/10/31/your-url-is-your-state.html">Your URL Is Your State</a> | Ahmad Alfy</p>
+<p><strong>keywords:</strong> web development, url, state management, javascript</p>
+<p><strong>comment:</strong> Explains which application state belongs in URLs and how to encode it. Shows how thoughtful URL design makes views shareable and recoverable.</p>
+<p><strong>info:</strong> blog | 2025-10-31</p>
+<br class="small-break">
 <br class="small-break">
 <h1 id="various">Various</h1>
+<p><a href="https://news.ycombinator.com/item?id=44020591">Discussion: Spaced repetition systems have gotten better</a> | Hacker News community</p>
+<p><strong>keywords:</strong> learning, spaced repetition, anki, fsrs</p>
+<p><strong>comment:</strong> Discussion accompanying Domenic Denicola&#x27;s article already in this collection. Includes readers&#x27; experiences with flashcards, study workflows and spaced-repetition tools.</p>
+<p><strong>info:</strong> discussion | 2025-05-18</p>
+<br class="small-break">
+<p><a href="https://geacron.com/home-en/">GeaCron World History Atlas</a> | GeaCron</p>
+<p><strong>keywords:</strong> history, maps, timelines, visualization</p>
+<p><strong>comment:</strong> Interactive atlas for exploring political boundaries and historical events across different years, starting in 3000 BC.</p>
+<p><strong>info:</strong> web app</p>
+<br class="small-break">
 <p><a href="https://joe-antognini.github.io/astronomy/daylight">How fast the days are getting longer</a> | Joe Antognigni</p>
 <p><strong>keywords:</strong> interesting stuff</p>
 <p><strong>comment:</strong> Provides nice visualizations to show how much longer or shorter the days get throughout the year, considering latitude.</p>
-<p><strong>info:</strong> blog | 2023-03-30 00:00:00</p>
+<p><strong>info:</strong> blog | 2023-03-30</p>
+<br class="small-break">
+<p><a href="https://perthirtysix.com/how-the-heck-does-gps-work">How The Heck Does GPS Work?</a> | Shri Khalpada</p>
+<p><strong>keywords:</strong> gps, geometry, relativity, visualization</p>
+<p><strong>comment:</strong> Interactive explanation of how GPS turns timing measurements into a position. Covers satellite geometry, clock errors and why relativity matters.</p>
+<p><strong>info:</strong> blog | 2026-04-11</p>
 <br class="small-break">
 <p><a href="https://www.lesswrong.com/rationality">Lesswrong</a></p>
 <p><strong>keywords:</strong> cognitive biases</p>
 <p><strong>comment:</strong> Popular blog dedicated to learning about cognitive biases and improving rational reasoning.</p>
 <p><strong>info:</strong> blog</p>
 <br class="small-break">
+<p><a href="https://ciechanow.ski/lights-and-shadows/">Lights and Shadows</a> | Bartosz Ciechanowski</p>
+<p><strong>keywords:</strong> light, shadows, optics, visualization</p>
+<p><strong>comment:</strong> Interactive explanation of how light sources produce illumination and shadows. The visualizations make it easy to explore the effects of distance, angle and source size.</p>
+<p><strong>info:</strong> blog | 2020-07-01</p>
+<br class="small-break">
+<p><a href="https://www.vectorculture.org/p/not-for-human-consumption">Not For Human Consumption</a> | somewheresy</p>
+<p><strong>keywords:</strong> peptides, pharmaceutical industry, online communities</p>
+<p><strong>comment:</strong> Article about grey-market peptides and the informal infrastructure around their sale and testing. The full article is behind a subscription.</p>
+<p><strong>info:</strong> blog | 2026-01-01</p>
+<br class="small-break">
+<p><a href="https://bsky.app/profile/wang.social">Peter W on Bluesky</a> | Peter W</p>
+<p><strong>keywords:</strong> python, ai, technology, society</p>
+<p><strong>comment:</strong> Bluesky profile of the Anaconda founder and creator of PyData, PyScript, Bokeh and Datashader. Interests include technology and the human condition.</p>
+<p><strong>info:</strong> social media</p>
+<br class="small-break">
+<p><a href="https://netztransparenz.tennet.eu/fileadmin/user_upload/Company/Innovation/Hydrogen/Quo-Vadis-Elektrolyse_DIN-A4_quer_V8_download.pdf">Quo vadis, Elektrolyse?</a> | Thorsten Brümmer, Alexander Heim, Hendrik Moser, Lukas Wimmer</p>
+<p><strong>keywords:</strong> energy system, hydrogen, electrolysis, power to gas</p>
+<p><strong>comment:</strong> Study on selecting power-to-gas locations in northwestern Lower Saxony and Schleswig-Holstein. Evaluates sites against electricity-grid, gas-network and environmental criteria.</p>
+<p><strong>info:</strong> research report | 2021</p>
+<br class="small-break">
 <p><a href="https://domenic.me/fsrs/">Spaced Repetition Systems Have Gotten Way Better</a> | Domenic Denicola</p>
 <p><strong>keywords:</strong> learning</p>
 <p><strong>comment:</strong> Discussed advances in spaced repetition systems. Towards the end is a collection of resources for a further deep dive into the topic.</p>
-<p><strong>info:</strong> blog | 2025-05-18 00:00:00</p>
+<p><strong>info:</strong> blog | 2025-05-18</p>
 <br class="small-break">
 <p><a href="https://phiresky.github.io/blog/2025/visualizing-all-books-in-isbn-space/">Visualizing all books of the world in ISBN-Space</a> | phiresky</p>
 <p><strong>keywords:</strong> visualization</p>
 <p><strong>comment:</strong> Visualization of ISBN address space</p>
-<p><strong>info:</strong> blog | 2025-01-31 00:00:00</p>
+<p><strong>info:</strong> blog | 2025-01-31</p>
+<br class="small-break">
+<p><a href="https://mimansajaiswal.github.io/posts/mac-softwares/">What softwares do I actually use on my Mac as a software enthusiast?</a> | Mimansa Jaiswal</p>
+<p><strong>keywords:</strong> macos, software, productivity, developer tools</p>
+<p><strong>comment:</strong> Personal collection of Mac applications with explanations of how they fit into everyday work. Includes development tools and ongoing updates to the list.</p>
+<p><strong>info:</strong> blog | 2023-07-25</p>
 <br class="small-break">
 <br class="small-break">
 <h1 id="virtual-reality">Virtual Reality</h1>
