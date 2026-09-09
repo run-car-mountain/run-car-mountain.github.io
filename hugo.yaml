@@ -49,6 +49,8 @@ minify:
   minifyOutput: true
 
 params:
+  label:
+    iconSVG: '<svg xmlns="http://www.w3.org/2000/svg" width="25" height="28" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#b73827" d="M0 0h100v56L56 100H0V78h35l35-35V23H0z"/></svg>'
   defaultTheme: light
   disableThemeToggle: true
   profileMode:

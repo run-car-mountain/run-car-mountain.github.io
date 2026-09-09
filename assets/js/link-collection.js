@@ -13,7 +13,8 @@
     let scheduled = false;
     const updateCurrentCategory = () => {
         scheduled = false;
-        const offset = parseFloat(getComputedStyle(collection).getPropertyValue('--collection-scroll-offset'));
+        const offset = (parseFloat(getComputedStyle(sections[0].heading).scrollMarginTop) || 0)
+            + (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0);
         let current = sections[0];
         for (const section of sections) {
             if (section.heading.getBoundingClientRect().top > offset + 2) break;
@@ -45,6 +46,17 @@
         }
         scheduleUpdate();
     });
+
+    // The site's header can become taller when its navigation wraps on mobile.
+    const header = document.querySelector('.header');
+    const measureHeader = () => {
+        const pinned = header && ['sticky', 'fixed'].includes(getComputedStyle(header).position);
+        const height = pinned ? Math.ceil(header.getBoundingClientRect().height) : 0;
+        collection.style.setProperty('--collection-header-height', `${height}px`);
+        scheduleUpdate();
+    };
+    if (header) new ResizeObserver(measureHeader).observe(header);
+    measureHeader();
 
     // Handle these anchors before PaperMod's general smooth-scroll handler so
     // the mobile menu closes before the destination's position is measured.

@@ -1,0 +1,8 @@
+/* Move whole navigation items to another row instead of splitting their labels. */
+#menu li {
+    flex-shrink: 0;
+}
+
+#menu a {
+    white-space: nowrap;
+}

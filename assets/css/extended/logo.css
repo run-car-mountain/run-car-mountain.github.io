@@ -1,0 +1,33 @@
+/* Retain the red monogram and condensed wordmark independently of page styling. */
+.logo > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: var(--header-height, 60px);
+    color: #202622;
+    font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+.logo > a > svg {
+    flex: 0 0 auto;
+    width: 25px;
+    height: 28px;
+    margin: 0;
+    transform: none;
+}
+
+/* PaperMod emits a separator even when there is no alternate language. */
+.lang-switch:has(> li:only-child) {
+    display: none;
+}
+
+@media (max-width: 760px) {
+    .logo > a {
+        font-size: 26px;
+    }
+}
