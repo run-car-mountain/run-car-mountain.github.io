@@ -1,0 +1,5 @@
+{{ if not .IsZero }}
+<time class="print-date" datetime="{{ .Format "2006-01-02" }}">
+  <strong>{{ .Format "02" }}</strong> <span>{{ .Format "Jan 2006" }}</span>
+</time>
+{{ end }}

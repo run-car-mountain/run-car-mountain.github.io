@@ -1,33 +1,75 @@
-/* Retain the red monogram and condensed wordmark independently of page styling. */
-.logo > a {
+.nav .logo {
+    flex: none;
+    margin: 0;
+}
+
+.nav .brand {
     display: inline-flex;
     align-items: center;
-    gap: 12px;
-    min-height: var(--header-height, 60px);
-    color: #202622;
-    font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
-    font-size: 27px;
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: 0;
-    text-transform: uppercase;
+    gap: 0.63rem;
+    min-height: 44px;
+    color: var(--primary);
+    white-space: nowrap;
 }
 
-.logo > a > svg {
-    flex: 0 0 auto;
-    width: 25px;
-    height: 28px;
+/* The site's J is knocked out of the enamel end plate. */
+.brand-mark {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 35px;
+    padding-inline-end: 5px;
+    background:
+        linear-gradient(118deg, transparent 0 76%, #79291f 76% 79%, transparent 79% 83%, #79291f 83% 86%, transparent 86%),
+        var(--accent);
+    box-shadow: inset 0 -3px #822b21;
+    clip-path: polygon(5px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 5px);
+}
+
+.logo .brand-mark svg {
+    display: block;
+    width: 22px;
+    height: 23px;
     margin: 0;
-    transform: none;
+    border-radius: 0;
+    transform: translateY(-1px);
 }
 
-/* PaperMod emits a separator even when there is no alternate language. */
-.lang-switch:has(> li:only-child) {
-    display: none;
+.brand-mark path {
+    fill: #fff9e8;
 }
 
-@media (max-width: 760px) {
-    .logo > a {
-        font-size: 26px;
+.brand-wordmark {
+    display: block;
+    padding-inline-end: 0.06em;
+    font: 800 2.05rem/0.93 var(--display-font);
+    letter-spacing: -0.035em;
+    text-transform: uppercase;
+    transform: skewX(-7deg);
+}
+
+.nav .brand:hover .brand-wordmark {
+    color: var(--accent);
+}
+
+@media (max-width: 740px) {
+    .nav .brand {
+        min-height: 41px;
+        gap: 0.5rem;
+    }
+
+    .brand-mark {
+        width: 33px;
+        height: 26px;
+    }
+
+    .logo .brand-mark svg {
+        width: 16px;
+        height: 17px;
+    }
+
+    .brand-wordmark {
+        font-size: 1.5rem;
     }
 }

@@ -1,106 +1,37 @@
-# Visual Identity: Neon Horizon (Light Operational Cyberpunk)
+# Visual identity
 
-## Intent
-Create a distinct light-first visual identity that feels futuristic, technical, cinematic, and custom without becoming dark-mode heavy.
-The direction combines a bright editorial website with retro-anime operational UI: holographic overlays, diagnostic grids, measurement rails, command labels, and engineered surfaces.
+The site takes its visual cues from the title cards and painted backgrounds of late-1980s and 1990s Japanese science-fiction animation. The CV terminal is the color and material reference for new artwork. The homepage pairs a typographic title card with a harbour panorama. Collection pages use actual counts, publication dates and rules to establish scale on the paper.
 
-The site should feel like a personal writing interface projected over a future workstation, not like a generic SaaS page and not like a full emergency command terminal.
+## Type, ink and paper
 
-## Brand Keywords
-- Precise
-- Futuristic
-- Technical
-- Energetic
-- Editorial
-- Operational
-- Cinematic
+- Set the name above the painting in two voices. JAN is slanted condensed vermilion type. RÖDER is an upright ink serif. Give the umlaut room above its cap height.
+- Use Barlow Condensed for short labels, Space Grotesk for reading, IBM Plex Mono for metadata, and the Bodoni 72 / Didot / Times New Roman serif stack for title cards. Reserve tight tracking for large single words. Multiword headlines need visible word spaces.
+- Set the primary navigation into one charcoal rail with ivory key faces, mint hover and a persistent vermilion key for the current section. Use an inset dashed outline for keyboard focus.
+- On a text-only article, anchor the opening with an ink title card, a short dated colophon and a contents margin. The book index opens like facing pages, and the bibliography uses publication years as marginal headings.
+- Set dark ink `#17201f` on warm paper `#f4f1e8`. Vermilion `#b73222` connects the printed titles and current-section markers to the painted machinery. Teal `#185e55` identifies links. Mint phosphor belongs with the digital packets and the CRT.
+- Keep text on opaque surfaces. Use fine rules to align records and generous space around long-form writing. In the directory, a persistent vermilion bar and tinted row identify the current category. Hover underlines the category label in teal.
 
-## Design Principles
-1. Light by default: bright canvas, dark text, strong contrast.
-2. Cyberpunk as interface grammar, not decoration: grids, rails, labels, and telemetry should imply an operating system.
-3. Neon as signal, not wallpaper: use cyan, magenta, amber, and green as controlled status accents.
-4. Readability first: generous line height, restrained motion, clear hierarchy.
-5. Structured surfaces: cards, borders, HUD frames, and technical panels should feel engineered.
-6. Reusable system: styles are token-based and component-oriented.
+## Illustration prompt keywords
 
-## Reference Language
-The visual reference is retro-anime operational UI: diagnostic screens, command overlays, biological maps, waveform displays, emergency panels, and CRT-like system readouts.
+Use the built-in ImageGen tool with the CV painting as the style reference. Common prompt vocabulary includes *hand-painted theatrical animation background, opaque poster color on paper, deliberate ink contours, broad cast shadows, chipped vermilion enamel, dusty petrol-teal steel, cool daylight through wired glass, pale concrete in atmospheric perspective*. Concentrate scratches on corners and working parts. Keep large areas of paint quiet enough for the silhouette to read at thumbnail size.
 
-Characteristic traits:
-- Black or dark panels used as contained contrast zones, not as the whole site background.
-- Condensed uppercase labels with strong hierarchy: tiny diagnostic text beside oversized status words.
-- Orange/red for alerts, commands, labels, and measurement marks.
-- Mint/green for system data, checks, and online states.
-- Cyan/blue/violet/magenta for waveforms, topology, maps, and scientific overlays.
-- Measurement systems: rulers, tick marks, crosshairs, coordinates, scan lines, numbered axes.
-- Geometric overlays: hex grids, contour lines, body maps, waveform graphs, circuit routing, and modular boxes.
-- Flat vector forms softened by subtle analog texture: scanlines, glow, slight blur, and display noise.
-- Asymmetry and partial views: panels can feel cropped, live, or mid-scan rather than perfectly centered.
+### Tidal exchange
 
-Use these traits as inspiration for layout and interaction. Do not copy exact franchise terms, logos, screenshots, or copyrighted UI compositions.
+**Reusable prompt.** A panoramic cel-film background from water level in an imagined Hamburg harbour after rain. On the left, exposed storage caissons hold shelves of mint packets. A pipe carries the packets past brick warehouses. Across the water, two immense chipped vermilion crescents form a split indexing ring. An offset spindle lifts a stack of luminous data wafers from the Elbe. Water sheets off the wafers as a small ferry crosses the wake. Use industrial scale, broad planar cel shadows, decisive ink contours and a single diagonal of warm afternoon light on the red armour. Keep the tank cutaway and lifting mechanism legible near the horizontal middle of the frame.
 
-## Color System
-- `--theme`: near-white blue-tinted base.
-- `--entry`: white cards and content surfaces.
-- `--primary`: deep ink text.
-- `--secondary`: muted steel text.
-- `--border`: cool blue-gray separators.
-- `--accent-cyan`: primary interface glow, rails, active borders.
-- `--accent-magenta`: secondary energy, hover shadows, emphasis.
-- `--accent-amber`: warning/status labels and command chips.
-- `--accent-lime`: rare online/OK diagnostic signal.
+### Reference desk
 
-Color balance:
-- The global page stays light and editorial.
-- Dark panels are reserved for hero overlays, code blocks, and high-contrast diagnostic moments.
-- Amber/orange should appear as high-signal UI language, not as a full-page theme.
-- Avoid letting cyan/magenta gradients become generic decorative blobs.
+**Reusable prompt.** Paint one continuous 3:1 still life at desk height in the CV terminal room. An open vermilion drawer of indexed magnetic cartridges fills the left third. Worn teal technical hardbacks and an open foldout schematic fill the middle. An off-white scientific chart recorder feeds a strip of plotted paper on the right. Raking daylight enters through wired glass. Use opaque gouache, confident ink edges, chipped enamel and a hazy metropolitan background. Keep each object near the horizontal centerline of its own third and leave the surfaces free of legible lettering.
 
-## Typography
-- Headline font: `Orbitron` for display moments (hero, page titles, section labels).
-- Body/UI font: `Space Grotesk` for post readability and UI controls.
-- Mono/system font: `IBM Plex Mono` for code, coordinates, diagnostics, and small operational labels.
-- Body copy remains clean and comfortable; display typography is used selectively.
-- Uppercase micro-labels should be compact and purposeful. Use them to label panels and states, not to explain the website.
+The homepage aligns three links over adjacent crops of this painting. The link directory repeats the drawer in its opening spread. Books and Publications open with typographic section titles and live counts. If replacing the image, preserve those positions and test each crop separately.
 
-## Component Language
-- Header/navigation: translucent command bar with precise borders, active rails, notches, and non-pill control tabs.
-- Homepage hero: cinematic workstation image with HUD framing, internal rails, and a dark translucent shell panel.
-- Cards (`post-entry`, books): bright engineered surfaces with accent rails, small status chips, and hard neon hover shadows.
-- Buttons: crisp command controls with corner marks, gradient signal, and clear focus/hover states.
-- TOC and utility boxes: structured side panels with accent rail and compact index label.
-- Post content: editorial by default, with H2 markers, callout-style blockquotes, dark code blocks, and measured tables.
+### CV archive terminal
 
-## Atmosphere and Motion
-- Background uses CSS-generated technical atmosphere: layered grids, diagonal construction lines, scan texture, and viewport rails.
-- Raster imagery is used for cinematic moments such as the homepage hero, not as a full-page wallpaper.
-- Motion is short and purposeful (entry reveal + hover elevation).
-- Respect reduced-motion preferences.
+Use a wide shot at desk height. Show a scuffed vermilion enclosure, curved CRT glass, a wired-glass window and hazy towers. On screen, draw a schematic head and shoulders with a low-poly triangular wireframe, glowing mint vertices, an incomplete registration ring and restrained CRT bloom. Keep the portrait legible in a 3:1 crop.
 
-## Content Styling Rules
-- Keep intros short and scannable.
-- Use callouts/cards for key insights and references.
-- Keep visual density controlled: avoid stacking too many accent elements in one viewport.
-- Long-form reading always wins over theme density.
-- Avoid fake interface labels that do not map to a component role.
+## Project files
 
-## What To Avoid
-- Full dark-mode cyberpunk as the default site surface.
-- Generic SaaS pills, soft blobs, oversized rounded cards, and decorative gradients without structure.
-- Overusing emergency labels until every component feels equally urgent.
-- Dense terminal UI for normal prose.
-- Exact visual copies of anime screenshots, terms, logos, or proprietary UI layouts.
-- Heavy raster backgrounds behind article content.
-
-## Implementation Priorities
-1. Keep the light base and editorial readability.
-2. Make navigation and controls feel like command tabs instead of generic buttons.
-3. Use CSS for crisp global grids, scanlines, rails, and technical structure.
-4. Use hero imagery for cinematic context.
-5. Add operational labels only where they clarify component hierarchy.
-6. Tune mobile layouts to remove decorative density before readability suffers.
-
-## Implementation Map
-- `layouts/partials/extend_head.html`: typography loading.
-- `assets/css/extended/custom.css`: design tokens and component styles.
-- `hugo.yaml`: force light default theme for consistent UX.
+- `assets/css/extended/custom.css` defines the color, spacing and type tokens.
+- `assets/css/extended/home.css` and `layouts/index.html` compose the cover and illustrated reference desk.
+- `assets/css/extended/section-art.css` crops the desk detail for the link directory.
+- `assets/images/tidal-exchange.webp`, `static/illustrations/reference-desk.webp` and `content/about/images/cv-archive.webp` hold the three paintings.

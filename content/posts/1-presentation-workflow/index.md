@@ -1,10 +1,14 @@
 ---
-title: 'GenAI and Image Segmentation to spice up Presentations'
+title: 'Making slide visuals with generative AI and Segment Anything'
+description: 'A practical workflow for generating custom illustrations, removing their backgrounds, and placing them on presentation slides.'
+summary: 'Generate a custom illustration, isolate the subject with Segment Anything, and use it in a presentation slide.'
 date: 2024-02-23
 draft: false
+toc: true
 cover:
   image: "images/slide_with_image.png"
-  alt: "slide with image"
+  alt: "Title slide with an illustration of a glass office building"
+  hiddenInSingle: true
 tags: 
   - GenAI
   - productivity
@@ -12,10 +16,9 @@ tags:
 ---
 
 
-I have been a satisfied user of generative image models such as stable diffusion, Midjourney and DALL·E 2 for over one year now. Admittedly, around 2016 or 2017, when the outputs of Generative Adversarial Networks (GANs) looked super pixelated and weird at times[^ganexample], I did not get the appeal. Especially when compared with discriminative models that were more efficient and performed way better for sentiment classification and so on.
+To make a custom visual for a presentation, I generate an illustration, isolate the subject with Segment Anything, and place the cutout on the slide. Here’s the workflow I used for an example about AI in insurance.
 
-However, like many people, I realized the great potential of generative approaches at the latest after Midjourney V3 and V4 were launched at the end of 2022.
-While I mainly used these models to create images of imaginary landscapes and futuristic cityscapes, I have learned to appreciate them for more productive uses.
+I first used image models to make imaginary landscapes and futuristic cityscapes. By the time Midjourney V3 and V4 came out, the results looked useful for work too, a long way from the pixelated experiments I remember from 2016 and 2017.[^ganexample]
 
 ## Choosing the GenAI model
 
@@ -24,15 +27,16 @@ This is doubly important to quickly create images that are supposed to express a
 As added benefit, it can, at least semi-reliably, incorporate text into the images .
 While it might require a few tries, it generally seems to work.
 
-## Example Use Case: 
-For example, the following images were created with variants of the following prompt. While we can argue about the artistic value, it highlights how slides can be refined with little work, while avoding use of the typical pictograms or powerpoint templates:
+## An example for an insurance presentation {#example-use-case}
+
+I made these two illustrations with variations on the same prompt. Both gave me something specific to the presentation that I could use in place of a stock icon.
 
 **Prompt**
 
 > *Create the image of a futuristic insurance building. It has glass walls. In the inside can be seen a large digital brain that represents an AI that enhances the decisions of the firm. The interior should look modern and cozy, as is typical for a modern tech company. Perspective from outside looking in. On the top of the building is a sign that says "Super Insurance". Make sure that it is a perspective from outside overlooking the whole building.*
 
 **Generated images**
-{{< images-side-by-side "images/futuristic_insurance_building_1.png" "Paris" "images/futuristic_insurance_building_2.png" "Rome" >}}
+{{< images-side-by-side "images/futuristic_insurance_building_1.png" "First generated illustration of an insurance office" "images/futuristic_insurance_building_2.png" "Second generated illustration of an insurance office" >}}
 
 ## Removing the background
 
@@ -57,11 +61,11 @@ I am assuming that this functionality will be integrated into a variety of web a
 This image shows the positive (green) and negative (red) markers that you can use to mark the outline of the object.
 Due to the pattern recognition embedded into the model, in many cases only few markers are even necessary.
 
-{{< image-resize src="images/segment_anything_workflow.png" alt="slide with image" width="60%" >}}
+{{< image-resize src="images/segment_anything_workflow.png" alt="Segment Anything interface with green and red selection points" width="60%" >}}
 
 **Cropped Image on Presentation Slide**
-{{< image-resize src="images/slide_with_image.png" alt="slide with image" width="70%" >}}
+{{< image-resize src="images/slide_with_image.png" alt="Presentation title slide with the isolated office building illustration" width="70%" >}}
 
-# Links
+<span id="links"></span>
 [^ganexample]: https://blog.research.google/2017/04/teaching-machines-to-draw.html?m=1
 

@@ -82,35 +82,29 @@ def generate_sections(df: pd.DataFrame) -> Tuple[List[str], List[str]]:
         category = entry["category"]
         if category != current_category:
             if current_category is not None:
-                html_lines.append('<br class="small-break">')
+                html_lines.append("</section>")
             anchor = category_anchor(category)
-            html_lines.append(f'<h1 id="{escape(anchor)}">{escape(category)}</h1>')
+            html_lines.append('<section class="resource-group">')
+            html_lines.append(f'<h2 id="{escape(anchor)}" class="resource-group__heading">{escape(category)}</h2>')
             toc_lines.append(f'<li><a href="#{escape(anchor)}">{escape(category)}</a></li>')
             current_category = category
 
-        title_line = f'<a href="{escape(entry["url"])}">{escape(entry["title"])}</a>'
-        if entry["author"]:
-            title_line += f" | {escape(entry['author'])}"
-        html_lines.append(f"<p>{title_line}</p>")
+        html_lines.append('<article class="resource">')
+        html_lines.append(f'<h3><a href="{escape(entry["url"])}">{escape(entry["title"])}</a></h3>')
+
+        metadata = [entry[key] for key in ("author", "media", "date") if entry[key]]
+        if metadata:
+            html_lines.append(f'<p class="resource__meta">{escape(" | ".join(metadata))}</p>')
+
+        if entry["comment"]:
+            html_lines.append(f'<p class="resource__description">{escape(entry["comment"])}</p>')
 
         if entry["keywords"]:
-            html_lines.append(
-                f"<p><strong>keywords:</strong> {escape(entry['keywords'])}</p>"
-            )
-        if entry["comment"]:
-            html_lines.append(
-                f"<p><strong>comment:</strong> {escape(entry['comment'])}</p>"
-            )
+            html_lines.append(f'<p class="resource__keywords">{escape(entry["keywords"])}</p>')
+        html_lines.append("</article>")
 
-        info_line = []
-        if entry["media"]:
-            info_line.append(entry["media"])
-        if entry["date"]:
-            info_line.append(entry["date"])
-        if info_line:
-            html_lines.append(f"<p><strong>info:</strong> {escape(' | '.join(info_line))}</p>")
-
-        html_lines.append('<br class="small-break">')
+    if current_category is not None:
+        html_lines.append("</section>")
 
     return toc_lines, html_lines
 

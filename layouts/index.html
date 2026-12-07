@@ -1,101 +1,64 @@
 {{- define "main" }}
-
-<div id="homepage-content">
-{{- if (and site.Params.profileMode.enabled .IsHome) }}
-{{- partial "index_profile.html" . }}
-{{- else }} {{/* if not profileMode */}}
-</div>
-
-{{- if not .IsHome | and .Title }}
-<header class="page-header">
-  {{- partial "breadcrumbs.html" . }}
-  <h1>
-    {{ .Title }}
-    {{- if and (or (eq .Kind `term`) (eq .Kind `section`)) (.Param "ShowRssButtonInSectionTermList") }}
-    {{- with .OutputFormats.Get "rss" }}
-    <a href="{{ .RelPermalink }}" title="RSS" aria-label="RSS">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" height="23">
-        <path d="M4 11a9 9 0 0 1 9 9" />
-        <path d="M4 4a16 16 0 0 1 16 16" />
-        <circle cx="5" cy="19" r="1" />
-      </svg>
-    </a>
-    {{- end }}
-    {{- end }}
-  </h1>
-  {{- if .Description }}
-  <div class="post-description">
-    {{ .Description | markdownify }}
-  </div>
-  {{- end }}
-</header>
-{{- end }}
-
-{{- if .Content }}
-<div class="post-content">
-  {{- if not (.Param "disableAnchoredHeadings") }}
-  {{- partial "anchored_headings.html" .Content -}}
-  {{- else }}{{ .Content }}{{ end }}
-</div>
-{{- end }}
-
-{{- $pages := union .RegularPages .Sections }}
-
-{{- if .IsHome }}
-{{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
-{{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true"  }}
-{{- end }}
-
-{{- $paginator := .Paginate $pages }}
-
-{{- if and .IsHome site.Params.homeInfoParams (eq $paginator.PageNumber 1) }}
-{{- partial "home_info.html" . }}
-{{- end }}
-
-{{- $term := .Data.Term }}
-{{- range $index, $page := $paginator.Pages }}
-
-{{- $class := "post-entry" }}
-
-{{- $user_preferred := or site.Params.disableSpecial1stPost site.Params.homeInfoParams }}
-{{- if (and $.IsHome (eq $paginator.PageNumber 1) (eq $index 0) (not $user_preferred)) }}
-{{- $class = "first-entry" }}
-{{- else if $term }}
-{{- $class = "post-entry tag-entry" }}
-{{- end }}
-
-<article class="{{ $class }}">
-  {{- $isHidden := (.Param "cover.hiddenInList") | default (.Param "cover.hidden") | default false }}
-  {{- partial "cover.html" (dict "cxt" . "IsSingle" false "isHidden" $isHidden) }}
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">
-      {{- .Title }}
-      {{- if .Draft }}
-      <span class="entry-hint" title="Draft">
-        <svg xmlns="http://www.w3.org/2000/svg" height="20" viewBox="0 -960 960 960" fill="currentColor">
-          <path
-            d="M160-410v-60h300v60H160Zm0-165v-60h470v60H160Zm0-165v-60h470v60H160Zm360 580v-123l221-220q9-9 20-13t22-4q12 0 23 4.5t20 13.5l37 37q9 9 13 20t4 22q0 11-4.5 22.5T862.09-380L643-160H520Zm300-263-37-37 37 37ZM580-220h38l121-122-18-19-19-18-122 121v38Zm141-141-19-18 37 37-18-19Z" />
-        </svg>
-      </span>
-      {{- end }}
-    </h2>
+{{- $image := resources.Get "images/tidal-exchange.webp" }}
+{{- $small := $image.Resize "768x webp q84" }}
+{{- $medium := $image.Resize "1280x webp q84" }}
+<section class="cover" aria-labelledby="home-title">
+  <header class="cover-slate">
+    <div class="cover-credit">
+      <p class="cover-role">Data engineer <span aria-hidden="true">/</span> Hamburg</p>
+      <h1 id="home-title"><span class="given-name">Jan</span> <span class="family-name">Röder</span></h1>
+    </div>
+    <div class="cover-deck">
+      <p>I build data pipelines and write about databases, AI experiments, and how financial systems work.</p>
+      <div class="cover-links">
+        <a class="cover-primary" href="{{ "link-collection/" | relURL }}">Browse resources <span aria-hidden="true">→</span></a>
+        <a class="cover-secondary" href="{{ "about/" | relURL }}">About me <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
   </header>
-  {{- if (ne (.Param "hideSummary") true) }}
-  <div class="entry-content">
-    <p>{{ .Summary | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}</p>
+  <figure class="cover-stage">
+    <img class="cover-art" src="{{ $image.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $medium.RelPermalink }} {{ $medium.Width }}w, {{ $image.RelPermalink }} {{ $image.Width }}w"
+      sizes="(max-width: 1365px) 92vw, 1256px" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="A giant split red ring lifts luminous data wafers from Hamburg harbour, across from tanks holding mint-green packets." fetchpriority="high">
+    <figcaption class="frame-caption">
+      <span class="frame-title">Tidal exchange</span>
+      <span class="frame-place">Elbe harbour, imagined</span>
+      <a class="frame-link" href="{{ $image.RelPermalink }}" aria-label="View the full Tidal Exchange illustration"><span class="frame-icon" aria-hidden="true"></span>Full frame</a>
+    </figcaption>
+  </figure>
+</section>
+<dialog class="art-viewer" aria-labelledby="art-viewer-title">
+  <div class="art-viewer-bar">
+    <h2 id="art-viewer-title">Tidal exchange</h2>
+    <form method="dialog"><button autofocus>Close <span aria-hidden="true">×</span></button></form>
   </div>
+  <img data-src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="Mint packets run along the quay from cutaway storage tanks. Water pours from a stack of data wafers suspended inside a giant red ring above the harbour as a ferry passes.">
+</dialog>
+{{- $viewer := resources.Get "js/art-viewer.js" | minify | fingerprint }}
+<script defer src="{{ $viewer.RelPermalink }}" integrity="{{ $viewer.Data.Integrity }}"></script>
+<div class="home-features">
+  <section class="home-feature home-desk" aria-labelledby="home-desk">
+    <header class="feature-head"><h2 id="home-desk">Reference desk</h2></header>
+    <div class="desk-spread">
+      {{- range slice "link-collection" "books" "publications" }}
+        {{- with site.GetPage (printf "/%s" .) }}
+          <a class="desk-entry" href="{{ .RelPermalink }}">
+            <span class="desk-art" aria-hidden="true"></span>
+            <span class="desk-title">{{ .Title }} <span aria-hidden="true">↗</span></span>
+          </a>
+        {{- end }}
+      {{- end }}
+    </div>
+  </section>
+  {{- with site.GetPage "/posts" }}
+    {{- range first 1 .RegularPages.ByDate.Reverse }}
+      <section class="home-feature home-writing" aria-labelledby="home-writing">
+        <header class="feature-head"><h2 id="home-writing">Latest writing</h2><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time></header>
+        <a class="feature-story" href="{{ .RelPermalink }}">
+          <div><h3>{{ .Title }} <span aria-hidden="true">↗</span></h3><p>{{ .Description | default (.Summary | plainify | truncate 155) }}</p></div>
+        </a>
+      </section>
+    {{- end }}
   {{- end }}
-  {{- if not (.Param "hideMeta") }}
-  <footer class="entry-footer">
-    {{- partial "post_meta.html" . -}}
-  </footer>
-  {{- end }}
-  <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
-</article>
+
+</div>
 {{- end }}
-
-
-{{- end }}{{/* end profileMode */}}
-
-{{- end }}{{- /* end main */ -}}

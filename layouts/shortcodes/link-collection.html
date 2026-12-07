@@ -3,17 +3,27 @@
 {{- $entries := replaceRE `(?s)^<ul>.*?</ul>\s*` "" $content -}}
 
 <div class="link-collection">
+  <div class="link-collection__search" role="search" hidden>
+    <label for="resource-query">Find a resource</label>
+    <div class="link-collection__field">
+      <input id="resource-query" type="search" placeholder="Title, author, or keyword" aria-controls="resource-entries">
+    </div>
+    <output for="resource-query" aria-live="polite" aria-atomic="true"></output>
+  </div>
   {{- with $navigation }}
   <nav class="link-collection__nav" aria-label="Link categories">
     <details open>
-      <summary>Jump to category</summary>
+      <summary><span>Subject index</span><span class="link-collection__count">{{ len (findRE `<li>` (index . 0)) }} topics</span></summary>
       <div class="link-collection__categories">{{ index . 0 | safeHTML }}</div>
     </details>
   </nav>
   {{- end }}
-  <div class="link-collection__entries preserve-formatting">
-    {{ .Inner | .Page.RenderString }}
+  <div class="link-collection__entries" id="resource-entries">
     {{ $entries | safeHTML }}
+    <div class="link-collection__empty" hidden>
+      <p>No matching resources.</p>
+      <button type="button">Clear search</button>
+    </div>
   </div>
 </div>
 
