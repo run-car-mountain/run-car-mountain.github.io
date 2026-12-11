@@ -1,0 +1,368 @@
+/* The main title and its colophon share one baseline, as on a printed title leaf. */
+.reading-folio,
+.story,
+.main[data-section="posts"] {
+    --reading-rule: #a7aaa0;
+    --reading-red: var(--accent);
+    --reading-paper: var(--entry);
+    --reading-teal: var(--link);
+}
+
+.folio-title {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: clamp(14px, 3vw, 48px);
+    padding: clamp(14px, 2.8vw, 38px) 0 0;
+    border-top: 1px solid var(--primary);
+    border-bottom: 5px solid var(--primary);
+    margin-bottom: clamp(25px, 4vw, 56px);
+}
+
+.folio-title h1 {
+    padding-bottom: .12em;
+    font: 700 clamp(3.35rem, 11vw, 10.7rem)/.87 var(--title-font);
+    letter-spacing: -.045em;
+}
+
+.folio-imprint,
+.folio-jump {
+    align-self: stretch;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    flex-direction: column;
+    padding: .65rem clamp(14px, 2vw, 28px);
+    min-width: clamp(94px, 15vw, 188px);
+    border-left: 1px solid var(--primary);
+}
+
+.folio-imprint strong {
+    color: var(--entry);
+    font: 800 clamp(2.5rem, 5.4vw, 5.5rem)/.83 var(--display-font);
+    letter-spacing: -.035em;
+    font-variant-numeric: tabular-nums;
+}
+.folio-imprint {
+    border: 0;
+    background: var(--reading-red);
+    color: var(--entry);
+    clip-path: polygon(0 14px, 14px 0, 100% 0, 100% 100%, 0 100%);
+}
+.folio-imprint span,
+.folio-jump,
+.book-author,
+.book-keywords,
+.story-section,
+.print-date span,
+.story-topics a {
+    font: 600 .75rem/1.45 var(--mono-font);
+    letter-spacing: .045em;
+    text-transform: uppercase;
+}
+.folio-imprint span { margin-top: .5rem; }
+.folio-jump {
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    align-self: end;
+    gap: 1rem;
+    color: var(--entry);
+    background-color: var(--primary);
+}
+.folio-jump:hover, .folio-jump:focus-visible { background: var(--reading-red); }
+
+.reading-folio > .post-content:not(:has(.link-collection)) {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    line-height: 1.65;
+}
+
+.main[data-section="about"] .reading-folio > .post-content {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+    gap: clamp(24px, 4vw, 64px);
+}
+.profile-essay > p:first-child,
+.main[data-section="books"] .post-content > p:first-child {
+    max-width: 39ch;
+    margin: 0 0 1.4rem;
+    color: var(--primary);
+    font: 500 clamp(1.3rem, 2.25vw, 2.05rem)/1.31 var(--body-font);
+    letter-spacing: -.035em;
+}
+.profile-essay :is(h2,h3), .profile-record h2, .profile-photos h2 {
+    margin: 1.2em 0 .45em;
+    padding: 0;
+    border: 0;
+    font: 700 clamp(1.65rem, 2.7vw, 2.4rem)/1 var(--display-font);
+}
+.profile-record { align-self: start; border: 1px solid var(--reading-rule); background: var(--reading-paper); }
+.profile-record > h2 {
+    margin: 0;
+    padding: .9rem 1rem;
+    background: var(--console);
+    color: var(--phosphor);
+    font: 600 .82rem/1.2 var(--mono-font);
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+.post-content .profile-record img { margin-block: 0; }
+.post-content .profile-record table { display: table; margin: 0; font-size: .9rem; word-break: normal; }
+.main[data-section="about"] .profile-record table :is(th,td) { padding: .8rem 1rem; vertical-align: top; }
+.profile-record th, .profile-record td:first-child { color: var(--reading-teal); font: 500 .77rem/1.5 var(--mono-font); }
+.profile-record th { background: var(--tertiary); }
+.profile-record td:first-child { width: 30%; }
+.profile-photos { grid-column: 1 / -1; }
+.profile-photos h2 { margin: 0 0 .6em; }
+.profile-photos .image-pair { gap: clamp(8px, 1.25vw, 18px); margin-block: .8rem; }
+
+/* An open-book spread: a continuous binding gutter with author, title and marginal notes. */
+.main[data-section="books"] .books-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    border-block: 3px solid var(--primary);
+    background: var(--entry);
+}
+.main[data-section="books"] .book-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .8rem;
+    padding: clamp(22px, 3vw, 42px);
+    border: 0;
+    border-top: 1px solid var(--reading-rule);
+    background: transparent;
+}
+.main[data-section="books"] .book-card:nth-child(even) {
+    border-left: 1px solid var(--reading-rule);
+    background: linear-gradient(90deg, #2023200d, transparent 20px);
+}
+.main[data-section="books"] .book-card:nth-child(-n+2) { border-top: 0; }
+.book-reference {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-content: start;
+    width: 100%;
+}
+.main[data-section="books"] .book-author {
+    grid-row: 1;
+    color: var(--reading-red);
+    margin: 0 0 .9rem;
+}
+.main[data-section="books"] .book-title {
+    max-width: 23ch;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font: 700 clamp(2.05rem, 3.35vw, 3.6rem)/.99 var(--title-font);
+    letter-spacing: -.018em;
+    word-spacing: .075em;
+    text-wrap: balance;
+}
+.main[data-section="books"] .book-keywords {
+    max-width: 95%;
+    margin: .85rem 0 0;
+    color: var(--reading-teal);
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: .005em;
+}
+.book-description { max-width: 52ch; }
+
+/* The years do double duty as the running sideheads of the bibliography. */
+.publication-years {
+    display: flex;
+    flex-wrap: wrap;
+    margin: -.6rem 0 1.8rem;
+    border-block-end: 1px solid var(--reading-rule);
+}
+.publication-years a {
+    display: block;
+    padding: .65rem .95rem;
+    color: var(--reading-teal);
+    font: 600 .8rem/1.45 var(--mono-font);
+}
+.publication-years a:first-child { padding-left: 0; }
+.publication-years a:hover { color: var(--reading-red); text-decoration: underline; }
+.main[data-section="publications"] .post-content { max-width: 68rem; }
+.main[data-section="publications"] .post-content h2 {
+    margin: .8em 0 .2em;
+    padding: .15em 0 0;
+    border-top: 2px solid currentColor;
+    color: var(--reading-red);
+    font: 800 clamp(3rem, 5.8vw, 6rem)/.92 var(--display-font);
+    letter-spacing: -.04em;
+}
+.main[data-section="publications"] .post-content h2:first-child { margin-top: 0; }
+.main[data-section="publications"] .post-content h3 {
+    max-width: 36ch;
+    margin: 0 0 .5em;
+    font: 700 clamp(1.6rem, 2.75vw, 2.65rem)/1.07 var(--title-font);
+    letter-spacing: -.018em;
+    word-spacing: .075em;
+}
+.main[data-section="publications"] .post-content > p { margin-bottom: 2rem; }
+
+/* A date is the colophon for both the index and the article's theatrical title card. */
+.print-date {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .45rem;
+    color: var(--reading-red);
+    font-variant-numeric: tabular-nums;
+}
+.print-date strong { font: 800 clamp(3.3rem, 7vw, 7.8rem)/.79 var(--display-font); letter-spacing: -.055em; }
+.print-date span { white-space: nowrap; }
+
+.story-listing {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(5rem, .35fr) minmax(0, 2fr);
+    align-items: start;
+    gap: clamp(16px, 3.2vw, 46px);
+    padding: clamp(20px, 3vw, 40px) 0;
+    border-bottom: 1px solid var(--primary);
+}
+.story-listing:has(.entry-cover) { grid-template-columns: minmax(5rem,.35fr) minmax(0,1.55fr) minmax(0, .85fr); }
+.story-listing h2 {
+    max-width: 28ch;
+    font: 800 clamp(2.35rem, 4.1vw, 4.5rem)/.98 var(--display-font);
+    letter-spacing: -.02em;
+    text-wrap: balance;
+}
+.story-listing h2 a::after { position: absolute; inset: 0; content: ""; }
+.story-listing h2 a:hover, .story-listing h2 a:focus-visible { color: var(--reading-red); }
+.story-listing small, .story-credit { font: 600 .8rem/1.5 var(--mono-font); }
+.story-credit { margin: 0 0 .5rem; }
+.story-listing:not(:has(.print-date)) { grid-template-columns: minmax(0,1.9fr); }
+.story-listing:has(.entry-cover):not(:has(.print-date)) { grid-template-columns: minmax(0,1.9fr) minmax(0, .85fr); }
+.story-listing p { max-width: 56ch; margin-top: .75rem; }
+.story-listing .entry-cover { margin: 0; border: 1px solid var(--reading-rule); }
+
+.story-title {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(105px, 16%);
+    grid-template-areas: 'section date' 'title date' 'deck date';
+    column-gap: clamp(20px, 4.5vw, 70px);
+    padding: clamp(22px, 3.5vw, 52px);
+    color: var(--entry);
+    background: var(--console);
+    border-inline-start: clamp(5px, .7vw, 10px) solid var(--accent);
+}
+.story-section {
+    grid-area: section;
+    justify-self: start;
+    color: var(--phosphor);
+}
+.story-section:hover { text-decoration: underline; }
+.story-title h1 {
+    grid-area: title;
+    margin: clamp(20px, 3.5vw, 48px) 0 0;
+    max-width: 21ch;
+    color: var(--entry);
+    font: 700 clamp(2.7rem, 5.8vw, 6.5rem)/.97 var(--title-font);
+    letter-spacing: -.028em;
+    word-spacing: .10em;
+    text-transform: uppercase;
+    text-wrap: balance;
+}
+.story-title h1 small { font: 600 .75rem var(--mono-font); }
+.story-title .print-date {
+    grid-area: date;
+    align-items: flex-end;
+    justify-content: flex-start;
+    border-left: 1px solid #87978b;
+    color: #ff765b;
+}
+.story-title .print-date strong { font-size: clamp(4.5rem, 9.5vw, 9rem); }
+.story-title .print-date span { color: var(--entry); }
+.story-deck {
+    grid-area: deck;
+    max-width: 57ch;
+    margin-top: 1.25rem;
+    color: #d3ded5;
+    font-size: clamp(1rem, 1.45vw, 1.2rem);
+    line-height: 1.5;
+}
+.story-pages {
+    display: grid;
+    grid-template-columns: minmax(9rem, .46fr) minmax(0, 1.6fr);
+    gap: clamp(24px, 4.5vw, 66px);
+    margin-top: clamp(24px, 4.5vw, 68px);
+}
+.story-margin {
+    align-self: start;
+    position: sticky;
+    top: calc(var(--header-height) + 1rem);
+}
+.story-margin .article-toc {
+    margin: 0;
+    padding: .8rem 0;
+    border: 0;
+    border-block: 2px solid var(--primary);
+    background: transparent;
+}
+.story-margin .article-toc a { display: inline-block; line-height: 1.45; }
+.story-topics { display: flex; flex-wrap: wrap; gap: .35rem .7rem; margin-top: .85rem; }
+.story-topics a { color: var(--reading-teal); text-decoration: underline; text-underline-offset: .2em; }
+.story-pages .post-content:not(:has(.link-collection)) {
+    max-width: 47rem;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+.story-pages .post-content > p:first-child { font-size: 1.17em; font-weight: 500; }
+.story-pages .post-content h2 {
+    border-top: 2px solid var(--primary);
+    padding: .38em 0 0;
+    font: 700 clamp(1.95rem, 3.3vw, 2.95rem)/1.04 var(--title-font);
+    letter-spacing: -.018em;
+    word-spacing: .075em;
+}
+.story-pages .post-content h3 { font: 700 clamp(1.4rem, 2.5vw, 2rem)/1.1 var(--display-font); }
+.story > .entry-cover { margin: 1.5rem auto; max-width: 55rem; }
+.story > .entry-cover img { max-height: 30rem; object-fit: contain; }
+
+@media (min-width: 761px) {
+    .main[data-section="publications"] .post-content {
+        display: grid;
+        grid-template-columns: clamp(110px, 16vw, 205px) minmax(0,1fr);
+        column-gap: clamp(32px, 5vw, 76px);
+        align-items: start;
+    }
+    .main[data-section="publications"] .post-content h2 {
+        grid-column: 1;
+        margin: 0;
+    }
+    .main[data-section="publications"] .post-content > :not(h2) { grid-column: 2; }
+    .main[data-section="publications"] .post-content h2 + h3 { padding-top: .34em; border-top: 2px solid var(--primary); }
+}
+
+@media (max-width: 760px) {
+    .main[data-section="about"] .reading-folio > .post-content, .main[data-section="books"] .books-grid, .story-pages { grid-template-columns: minmax(0,1fr); }
+    .profile-essay > :last-child { margin-bottom: 0; }
+    .main[data-section="about"] .profile-record table :is(th,td) { padding: .65rem; }
+    .main[data-section="books"] .book-card:nth-child(even) { border-left: 0; background: transparent; }
+    .main[data-section="books"] .book-card:nth-child(2) { border-top: 1px solid var(--reading-rule); }
+    .story-listing:has(.entry-cover) { grid-template-columns: minmax(4rem, .3fr) minmax(0,1.7fr); }
+    .story-listing .entry-cover { grid-column: 2; max-width: 18rem; }
+    .story-margin { position: static; }
+}
+@media (max-width: 540px) {
+    .folio-title { grid-template-columns: minmax(0,1fr); gap: .8rem; }
+    .folio-imprint { justify-self: start; padding: .35rem .7rem; border: 0; flex-direction: row; align-items: baseline; justify-content: start; gap: .45rem; clip-path: none; }
+    .folio-imprint strong { font-size: 1.6rem; }
+    .folio-imprint span { margin: 0; }
+    .folio-jump { justify-self: start; min-width: 0; border: 0; }
+    .story-title { grid-template-columns: minmax(0,1fr) auto; grid-template-areas: 'section date' 'title title' 'deck deck'; align-items: baseline; }
+    .story-title .print-date { flex-direction: row; align-items: baseline; border: 0; }
+    .story-title .print-date strong { font-size: 1.6rem; }
+    .story-title h1 { font-size: clamp(2.55rem, 9vw, 3.3rem); }
+}

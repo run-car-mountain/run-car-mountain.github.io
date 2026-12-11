@@ -1,0 +1,36 @@
+{{ define "main" }}
+<article class="story">
+  <header class="story-title">
+    <a class="story-section" href="{{ .CurrentSection.RelPermalink }}">← {{ .CurrentSection.Title }}</a>
+    <h1>{{ .Title }}{{ if .Draft }} <small>(Draft)</small>{{ end }}</h1>
+    {{ with .Description }}<p class="story-deck">{{ . }}</p>{{ end }}
+    {{ if not (.Param "hideMeta") }}{{ partial "print-date.html" .Date }}{{ end }}
+  </header>
+  {{ $hidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
+  {{ partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $hidden) }}
+  <div class="story-pages">
+    <aside class="story-margin" aria-label="Article navigation">
+      {{ if not (.Param "hideMeta") }}
+        {{ if not (.Param "hideAuthor") }}{{ with partial "author.html" . }}<p class="story-credit">{{ . }}</p>{{ end }}{{ end }}
+        {{ if .Param "ShowReadingTime" }}<p class="story-credit">{{ i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime) }}</p>{{ end }}
+        {{ if .Param "ShowWordCount" }}<p class="story-credit">{{ i18n "words" .WordCount | default (printf "%d words" .WordCount) }}</p>{{ end }}
+        {{ partial "translation_list.html" . }}
+        {{ partial "edit_post.html" . }}
+        {{ partial "post_canonical.html" . }}
+      {{ end }}
+      {{ if .Param "ShowToc" }}{{ partial "toc.html" . }}{{ end }}
+      {{ with .GetTerms (site.Language.Params.Taxonomies.tag | default "tags") }}
+      <nav class="story-topics" aria-label="Article topics">
+        {{ range . }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+      </nav>
+      {{ end }}
+    </aside>
+    <div class="post-content">
+      {{ if .Param "disableAnchoredHeadings" }}{{ .Content }}{{ else }}{{ partial "anchored_headings.html" .Content }}{{ end }}
+    </div>
+  </div>
+  {{ if .Param "ShowPostNavLinks" }}{{ partial "post_nav_links.html" . }}{{ end }}
+  {{ if and site.Params.ShowShareButtons (ne .Params.disableShare true) }}{{ partial "share_icons.html" . }}{{ end }}
+  {{ if .Param "comments" }}{{ partial "comments.html" . }}{{ end }}
+</article>
+{{ end }}

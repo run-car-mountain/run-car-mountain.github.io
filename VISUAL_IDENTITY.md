@@ -1,106 +1,66 @@
-# Visual Identity: Neon Horizon (Light Operational Cyberpunk)
+# Visual identity
 
-## Intent
-Create a distinct light-first visual identity that feels futuristic, technical, cinematic, and custom without becoming dark-mode heavy.
-The direction combines a bright editorial website with retro-anime operational UI: holographic overlays, diagnostic grids, measurement rails, command labels, and engineered surfaces.
+The site takes its visual cues from the title cards and painted backgrounds of late-1980s and 1990s Japanese science-fiction animation. The CV terminal and Reference Desk paintings guide the colors and materials. The homepage pairs a typographic title card with a view across the river from a computer desk. Collection pages use actual counts, publication dates and rules to establish scale on the paper.
 
-The site should feel like a personal writing interface projected over a future workstation, not like a generic SaaS page and not like a full emergency command terminal.
+## Type, ink and paper
 
-## Brand Keywords
-- Precise
-- Futuristic
-- Technical
-- Energetic
-- Editorial
-- Operational
-- Cinematic
+- Set the name above the painting in two voices. JAN is slanted condensed vermilion type. RÖDER is an upright ink serif. Give the umlaut room above its cap height.
+- Use Barlow Condensed for short labels, Space Grotesk for reading, IBM Plex Mono for metadata, and the Bodoni 72 / Didot / Times New Roman serif stack for title cards. Reserve tight tracking for large single words. Multiword headlines need visible word spaces.
+- Set the primary navigation into one charcoal rail with ivory key faces, mint hover and a persistent vermilion key for the current section. Use an inset dashed outline for keyboard focus.
+- On a text-only article, anchor the opening with an ink title card, a short dated colophon and a contents margin. The book index opens like facing pages, and the bibliography uses publication years as marginal headings.
+- Set dark ink `#17201f` on warm paper `#f4f1e8`. Vermilion `#b73222` connects the printed titles and current-section markers to the painted machinery. Teal `#185e55` identifies links. In the paintings, use luminous mint for screen traces, working indicator lamps and translucent data packets.
+- Keep text on opaque surfaces. Use fine rules to align records and generous space around long-form writing. In the directory, a persistent vermilion bar and tinted row identify the current category. Hover underlines the category label in teal.
 
-## Design Principles
-1. Light by default: bright canvas, dark text, strong contrast.
-2. Cyberpunk as interface grammar, not decoration: grids, rails, labels, and telemetry should imply an operating system.
-3. Neon as signal, not wallpaper: use cyan, magenta, amber, and green as controlled status accents.
-4. Readability first: generous line height, restrained motion, clear hierarchy.
-5. Structured surfaces: cards, borders, HUD frames, and technical panels should feel engineered.
-6. Reusable system: styles are token-based and component-oriented.
+## Illustration prompt keywords
 
-## Reference Language
-The visual reference is retro-anime operational UI: diagnostic screens, command overlays, biological maps, waveform displays, emergency panels, and CRT-like system readouts.
+Use the built-in ImageGen tool with the CV painting as the style reference. Common prompt vocabulary includes *hand-painted theatrical animation background, opaque poster color on paper, deliberate ink contours, broad cast shadows, chipped vermilion enamel, dusty petrol-teal steel, cool daylight through wired glass, pale concrete in atmospheric perspective*. Concentrate scratches on corners and working parts. Keep large areas of paint quiet enough for the silhouette to read at thumbnail size.
 
-Characteristic traits:
-- Black or dark panels used as contained contrast zones, not as the whole site background.
-- Condensed uppercase labels with strong hierarchy: tiny diagnostic text beside oversized status words.
-- Orange/red for alerts, commands, labels, and measurement marks.
-- Mint/green for system data, checks, and online states.
-- Cyan/blue/violet/magenta for waveforms, topology, maps, and scientific overlays.
-- Measurement systems: rulers, tick marks, crosshairs, coordinates, scan lines, numbered axes.
-- Geometric overlays: hex grids, contour lines, body maps, waveform graphs, circuit routing, and modular boxes.
-- Flat vector forms softened by subtle analog texture: scanlines, glow, slight blur, and display noise.
-- Asymmetry and partial views: panels can feel cropped, live, or mid-scan rather than perfectly centered.
+### Window seat
 
-Use these traits as inspiration for layout and interaction. Do not copy exact franchise terms, logos, screenshots, or copyrighted UI compositions.
+The hero and Reference Desk show two workstations in the same room. Keep the chipped teal terminal and vermilion lamp close enough to read at phone size. Let the skyline recede through wired glass. Pale reflections on the river separate the red train from the city behind it.
 
-## Color System
-- `--theme`: near-white blue-tinted base.
-- `--entry`: white cards and content surfaces.
-- `--primary`: deep ink text.
-- `--secondary`: muted steel text.
-- `--border`: cool blue-gray separators.
-- `--accent-cyan`: primary interface glow, rails, active borders.
-- `--accent-magenta`: secondary energy, hover shadows, emphasis.
-- `--accent-amber`: warning/status labels and command chips.
-- `--accent-lime`: rare online/OK diagnostic signal.
+<details>
+<summary>Window seat · Original ImageGen prompts</summary>
 
-Color balance:
-- The global page stays light and editorial.
-- Dark panels are reserved for hero overlays, code blocks, and high-contrast diagnostic moments.
-- Amber/orange should appear as high-signal UI language, not as a full-page theme.
-- Avoid letting cyan/magenta gradients become generic decorative blobs.
+Both passes used built-in ImageGen with [Reference Desk](static/illustrations/reference-desk.webp) as the second image. The links below point to the WebP copies.
 
-## Typography
-- Headline font: `Orbitron` for display moments (hero, page titles, section labels).
-- Body/UI font: `Space Grotesk` for post readability and UI controls.
-- Mono/system font: `IBM Plex Mono` for code, coordinates, diagnostics, and small operational labels.
-- Body copy remains clean and comfortable; display typography is used selectively.
-- Uppercase micro-labels should be compact and purposeful. Use them to label panels and states, not to explain the website.
+**First pass** — [Terraces](artwork/drafts/window-seat-terraces.webp) to [Terminal](artwork/drafts/window-seat-terminal.webp)
 
-## Component Language
-- Header/navigation: translucent command bar with precise borders, active rails, notches, and non-pill control tabs.
-- Homepage hero: cinematic workstation image with HUD framing, internal rails, and a dark translucent shell panel.
-- Cards (`post-entry`, books): bright engineered surfaces with accent rails, small status chips, and hard neon hover shadows.
-- Buttons: crisp command controls with corner marks, gradient signal, and clear focus/hover states.
-- TOC and utility boxes: structured side panels with accent rail and compact index label.
-- Post content: editorial by default, with H2 markers, callout-style blockquotes, dark code blocks, and measured tables.
+```text
+Repaint the Window Seat artwork as a companion shot from the very same room and hand as the Reference Desk. Output a single full-bleed ultra-wide panoramic anime background painting in 2.6:1 banner format, e.g. 2496 x 960. No framing graphic, no titles, no type, no website.
+Image 1 (window-seat-terraces) is the scene and composition to reinterpret. Image 2 (reference-desk) is the MASTER for the drawing, light, palette, materials and scale of detail. Let Image 2 decisively override the finish of Image 1. Imagine the painter of the second cel background stepped one workstation to the left to paint this shot for the same 1990s Japanese theatrical sci-fi film.
+Move the viewer a little closer to the desk, seated eye-level. Give the objects near the camera real presence like the large props of the second painting. A handsome industrial petrol-teal CRT with a convex nearly black screen and crisp delicate mint-green terminal traces and a couple of glowing status lamps anchors the left quarter, turned toward us, cropped by the left edge. A distinctive chipped vermilion red enamel dome lamp on a jointed post, a few worn books and pen cup anchor the right. Across the lower strip, the scratched teal worktop, chunky ivory mechanical keys and one small cream coffee cup. A few dark green leaves at the outer edges. Let objects overlap naturally. Strong shadow shapes on the desk. Keep the wide window and the heart of the picture open.
+Through the riveted teal window, preserve the red elevated train gliding over the broad river, treed islands, a red-crowned utility tower and stepped roof gardens amid a futuristic skyline. Make the red train a little nearer and legible, with a lovely articulated silhouette and dark windows silhouetted against the pale blue water. A subtle fine diamond safety mesh in the side pane only, as on Image 2. Keep the center pane clear. Soften the receding towers into 3 or 4 large pale blue-gray layers of summer air like the distant skyline behind the book. Quiet, eccentric industrial Japanese megastructures with boxy stacked profiles and a few antennas. Avoid hundreds of sharp window dots and distracting detail. Clear, friendly, cool daylight.
+The critical change is to paint it like the second image: precise dark hand-inked contours of varying weight, unbroken flat fields of opaque cel paint, confident hard-edged cast shadows, scuffed petrol blue steel with localized graphic grey paint losses and rusty edges, deep black recesses, warm parchment ivory, a few forceful vermilion shapes. Restrained hand-painted gouache imperfections on broad planes. Compose for clarity and strong silhouettes at small website size. Absolutely no gold filter, no sunset, no soft impressionist daubs, no airbrushed gloss, no uniform texture overlay, no gritty haze over the foreground, no photoreal or 3D rendering. No people, no robots, no floating overlays, no readable words, no logo.
+```
 
-## Atmosphere and Motion
-- Background uses CSS-generated technical atmosphere: layered grids, diagonal construction lines, scan texture, and viewport rails.
-- Raster imagery is used for cinematic moments such as the homepage hero, not as a full-page wallpaper.
-- Motion is short and purposeful (entry reveal + hover elevation).
-- Respect reduced-motion preferences.
+**Second pass** — [Terminal](artwork/drafts/window-seat-terminal.webp) to [Wired glass](assets/images/window-seat-wired-glass.webp)
 
-## Content Styling Rules
-- Keep intros short and scannable.
-- Use callouts/cards for key insights and references.
-- Keep visual density controlled: avoid stacking too many accent elements in one viewport.
-- Long-form reading always wins over theme density.
-- Avoid fake interface labels that do not map to a component role.
+```text
+Style-transfer refinement of a single cinema-wide 2.6:1 painted website hero. Image 1, the computer, train and red desk lamp, is the artwork to edit. Image 2, the drawer, open technical book and chart recorder, is the authoritative material, linework and color reference. Output one edge-to-edge painting in the same full 2.6:1 composition as Image 1. No added text or frame.
+Make this feel like the next painted background on the very same desk in Image 2 by adjusting the atmosphere beyond the window and the paint treatment. The summer day is bright and friendly. Change the saturated sky into a much paler, luminous powder blue with a few nearly white summer cloud banks, like the milky blue daylight through the wired glass of Image 2. Keep the distinctive architecture of Image 1 but let the skyline recede in translucent layers of pale grey blue cel paint with delicate antenna lines. Look closely at the low contrast cool towers in the window of Image 2. Water is quiet silvery blue-green with just a few almost white ripples, balanced by cool leafy greens. Keep light gathering on the water just behind the vermilion elevated train so its dark windows and red silhouette really sing. Retain the train exactly. No golden light, no artificial color grade or blur.
+Maintain the foreground placement and size exactly. Give the nearby props the immaculate fine mechanical inkwork, real material depth and precise hard cast shadow edges of Image 2. Use its limited pigments: worn petrol-teal steel, cool charcoal recesses, bone ivory keys, muted mint screen phosphor, chipped vermilion lamp enamel with a flat pale highlight like the red drawer. Deliberate, restrained irregular scratches concentrated along the edges of the sheet metal. The delicate paper texture and pigment of a hand-painted late 1980s or 1990s Japanese theatrical anime background. Keep the chipped terminal, chair, books, lamp, keyboard, lush plants, every window upright, the open river view and the red train in place. No additional objects, no book or drawer from the second picture, no people. No typography or readable lettering, no decorative UI elements, no ribbons, no branding, no split screen, no 3D rendering.
+```
 
-## What To Avoid
-- Full dark-mode cyberpunk as the default site surface.
-- Generic SaaS pills, soft blobs, oversized rounded cards, and decorative gradients without structure.
-- Overusing emergency labels until every component feels equally urgent.
-- Dense terminal UI for normal prose.
-- Exact visual copies of anime screenshots, terms, logos, or proprietary UI layouts.
-- Heavy raster backgrounds behind article content.
+</details>
 
-## Implementation Priorities
-1. Keep the light base and editorial readability.
-2. Make navigation and controls feel like command tabs instead of generic buttons.
-3. Use CSS for crisp global grids, scanlines, rails, and technical structure.
-4. Use hero imagery for cinematic context.
-5. Add operational labels only where they clarify component hierarchy.
-6. Tune mobile layouts to remove decorative density before readability suffers.
+### Packet vortex
 
-## Implementation Map
-- `layouts/partials/extend_head.html`: typography loading.
-- `assets/css/extended/custom.css`: design tokens and component styles.
-- `hugo.yaml`: force light default theme for consistent UX.
+**Reusable ImageGen prompt.** Use the Open Frequency radio illustration as the reference for ink weight, chipped vermilion enamel, warm ivory keys and cool daylight. Paint a 2.6:1 panorama from a standing operator’s viewpoint. Put a petrol-teal CRT and keyboard within reach on the left. Fill the curved glass with a green phosphor terminal. Set a compact packet log in monospaced type on the left, with a bright block cursor. On the right, vary the length and brightness of narrow columns of falling glyphs. Let daylight reflections show through the upper edge of the glass. Through the open window, show a lift drawing individual translucent mint packets from a cylindrical storage tank. Follow the packets along a clear guide to a red articulated gripper that fits a notched piece into a block. At the far right, rotate successive blocks into the depth of a tilted induction ring. Keep daylight between the machines so that the distant city and its skybridge remain visible.
+
+### Reference desk
+
+**Reusable prompt.** Paint one continuous 3:1 still life at desk height in the CV terminal room. An open vermilion drawer of indexed magnetic cartridges fills the left third. Worn teal technical hardbacks and an open foldout schematic fill the middle. An off-white scientific chart recorder feeds a strip of plotted paper on the right. Raking daylight enters through wired glass. Use opaque gouache, confident ink edges, chipped enamel and a hazy metropolitan background. Keep each object near the horizontal centerline of its own third and leave the surfaces free of legible lettering.
+
+The homepage links use adjacent crops of this painting. Each section header repeats its own detail. Links shows the cartridge drawer, Books the open schematic and Publications the chart recorder. Books and Publications keep live counts beneath their titles. If replacing the image, preserve those positions and test each crop separately.
+
+### CV archive terminal
+
+Use a wide shot at desk height. Show a scuffed vermilion enclosure, curved CRT glass, a wired-glass window and hazy towers. On screen, draw a schematic head and shoulders with a low-poly triangular wireframe, glowing mint vertices, an incomplete registration ring and restrained CRT bloom. Keep the portrait legible in a 3:1 crop.
+
+## Project files
+
+- `assets/css/extended/custom.css` defines the color, spacing and type tokens.
+- `assets/css/extended/home.css` and `layouts/index.html` compose the cover and illustrated reference desk.
+- `assets/css/extended/section-art.css` crops the desk painting for the Links, Books and Publications headers.
+- `assets/images/window-seat-wired-glass.webp`, `static/illustrations/reference-desk.webp` and `content/about/images/cv-archive.webp` hold the three main paintings.

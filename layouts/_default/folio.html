@@ -1,0 +1,18 @@
+{{ define "main" }}
+<article class="reading-folio">
+  {{ $imprint := dict "page" . }}
+  {{ if eq .Path "/books" }}
+    {{ $count := len (.Params.books | default slice) }}
+    {{ $imprint = merge $imprint (dict "value" (printf "%02d" $count) "label" (cond (eq $count 1) "Book note" "Book notes")) }}
+  {{ else if eq .Path "/publications" }}
+    {{ $count := 0 }}
+    {{ range .Fragments.Headings }}{{ range .Headings }}{{ $count = add $count (len .Headings) }}{{ end }}{{ end }}
+    {{ $imprint = merge $imprint (dict "value" (printf "%02d" $count) "label" (cond (eq $count 1) "Research paper" "Research papers")) }}
+  {{ end }}
+  {{ partial "folio-title.html" $imprint }}
+  {{ if .Param "ShowToc" }}{{ partial "toc.html" . }}{{ end }}
+  <div class="post-content">
+    {{ if .Param "disableAnchoredHeadings" }}{{ .Content }}{{ else }}{{ partial "anchored_headings.html" .Content }}{{ end }}
+  </div>
+</article>
+{{ end }}

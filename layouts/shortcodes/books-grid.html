@@ -9,18 +9,18 @@
     {{- $keywords := .keywords -}}
     {{- $description := .description -}}
     <article class="book-card">
-      <div class="book-body">
-        <h3 class="book-title">{{ $title }}</h3>
+      <header class="book-reference">
+        <h2 class="book-title">{{ $title }}</h2>
         {{- with $author }}
           <p class="book-author">{{ . }}</p>
         {{- end }}
         {{- with $keywords }}
-          <p class="book-keywords"><strong>Keywords:</strong> {{ . }}</p>
+          <p class="book-keywords">{{ . }}</p>
         {{- end }}
-        {{- with $description }}
-          <p class="book-description">{{ . }}</p>
-        {{- end }}
-      </div>
+      </header>
+      {{- with $description }}
+        <p class="book-description">{{ . }}</p>
+      {{- end }}
     </article>
   {{- end }}
 </div>

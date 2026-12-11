@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{ $pages := .RegularPages.ByDate.Reverse }}
+{{ $count := len $pages }}
+{{ partial "folio-title.html" (dict "page" . "value" (printf "%02d" $count) "label" (cond (eq $count 1) "Article" "Articles")) }}
+{{ with .Content }}<div class="post-content">{{ . }}</div>{{ end }}
+{{ $paginator := .Paginate $pages }}
+{{ range $paginator.Pages }}
+<article class="story-listing">
+  {{ if not (.Param "hideMeta") }}{{ partial "print-date.html" .Date }}{{ end }}
+  <div>
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}{{ if .Draft }} <small>(Draft)</small>{{ end }}</a></h2>
+    {{ if not (.Param "hideSummary") }}<p>{{ .Summary | plainify | htmlUnescape }}</p>{{ end }}
+  </div>
+  {{ $hidden := (.Param "cover.hiddenInList") | default (.Param "cover.hidden") | default false }}
+  {{ partial "cover.html" (dict "cxt" . "IsSingle" false "isHidden" $hidden) }}
+</article>
+{{ end }}
+{{ if gt $paginator.TotalPages 1 }}
+<nav class="pagination" aria-label="Post pages">
+  {{ with $paginator.Prev }}<a class="prev" href="{{ .URL }}">← Newer posts</a>{{ end }}
+  {{ with $paginator.Next }}<a class="next" href="{{ .URL }}">Older posts →</a>{{ end }}
+</nav>
+{{ end }}
+{{ end }}

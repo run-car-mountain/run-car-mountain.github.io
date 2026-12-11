@@ -1,0 +1,24 @@
+<header class="header">
+    <nav class="nav" aria-label="Primary">
+        <div class="logo">
+            {{- $label := site.Params.label.text | default site.Title }}
+            <a class="brand" href="{{ site.Home.RelPermalink }}" accesskey="h" title="{{ $label }} (Alt + H)"{{ if .IsHome }} aria-current="page"{{ end }}>
+                <span class="brand-mark" aria-hidden="true">
+                    {{- with site.Params.label.iconSVG }}{{ . | safeHTML }}{{ end -}}
+                </span>
+                <span class="brand-wordmark">{{ $label }}</span>
+            </a>
+        </div>
+        <ul id="menu">
+            {{- range site.Menus.main }}
+                {{- $active := $.IsMenuCurrent .Menu . }}
+                {{- $section := and .Page (.Page.IsAncestor $) }}
+                <li>
+                    <a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ else if $section }} aria-current="location"{{ end }}{{ with .Title }} title="{{ . }}"{{ end }}>
+                        {{- .Pre }}<span>{{ .Name }}</span>{{ .Post -}}
+                    </a>
+                </li>
+            {{- end }}
+        </ul>
+    </nav>
+</header>

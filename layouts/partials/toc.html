@@ -1,9 +1,15 @@
-{{ if and (gt .WordCount 100 ) (.Params.toc) }}
-<aside>
-    <header>
-    <h2>{{ .Title }}</h2>
-    </header>
-    {{ .TableOfContents }}
+{{ if eq .Path "/publications" }}
+<nav class="publication-years" aria-label="Publications by year">
+    {{ range .Fragments.Headings }}{{ range .Headings }}
+    <a href="#{{ .ID }}">{{ .Title }}</a>
+    {{ end }}{{ end }}
+</nav>
+{{ else if and (gt .WordCount 100 ) (.Params.toc) }}
+<aside class="article-toc" aria-label="Article contents">
+    <details{{ if .Param "TocOpen" }} open{{ end }}>
+        <summary>On this page</summary>
+        {{ .TableOfContents }}
+    </details>
 </aside>
 {{ end }}
 

@@ -1,0 +1,8 @@
+<header class="folio-title">
+  <h1>{{ .page.Title }}</h1>
+  {{ if .value }}
+    <p class="folio-imprint"><strong>{{ .value }}</strong> <span>{{ .label }}</span></p>
+  {{ else if eq .page.Path "/about" }}
+    <a class="folio-jump" href="#short-cv">Short CV <span aria-hidden="true">↓</span></a>
+  {{ end }}
+</header>

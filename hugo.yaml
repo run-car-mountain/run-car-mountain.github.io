@@ -3,9 +3,6 @@ title: "Jan's Blog"
 theme: 'PaperMod'
 languageCode: 'en-us'
 enableEmoji: true
-sectionPagesMenu: 'main'
-# PaperMod specific
-disableThemeToggle: true
 
 enableRobotsTXT: true
 buildDrafts: false
@@ -23,15 +20,6 @@ markup:
   tableOfContents:
     endLevel: 8
     startLevel: 1
-  homeInfoParams:
-    Title: Hi there wave
-    Content: Can be Info, links, about...
-  socialIcons:
-    - name: linkedin
-      url: "https://www.linkedin.com/in/jan-roeder-6529b2149"
-    - name: email
-      url: "mailto:6tpyfr13h@mozmail.com"
-
   # for search
   # https://fusejs.io/api/options.html
   fuseOpts:
@@ -49,20 +37,9 @@ minify:
   minifyOutput: true
 
 params:
+  label:
+    iconSVG: '<svg xmlns="http://www.w3.org/2000/svg" width="25" height="28" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#b73827" d="M0 0h100v56L56 100H0V78h35l35-35V23H0z"/></svg>'
   defaultTheme: light
   disableThemeToggle: true
-  profileMode:
-    enabled: true
-    title: "Welcome to Jan's Blog" # optional default will be site title
-    subtitle: "Learn with me about software development, artifical intelligence, <br>natural language processing, and finance."
-    imageUrl: "" # optional
-    imageTitle: "home image" # optional
-    imageWidth: 260 # custom size
-    imageHeight: 260 # custom size
-    buttons:
-      - name: About
-        url: "/about"
-      - name: Posts
-        url: "/posts"
   ShowToc: true
-  TocOpen: true
+  TocOpen: false
