@@ -1,5 +1,8 @@
 {{- define "main" }}
 {{- $image := resources.Get "images/window-seat-wired-glass.webp" }}
+{{- $bridge := resources.Get "images/window-seat-bridge.webp" | fingerprint }}
+{{- $farWater := resources.Get "images/window-seat-far-water.webp" | fingerprint }}
+{{- $nearWater := resources.Get "images/window-seat-near-water.webp" | fingerprint }}
 {{- $artTitle := "Window seat" }}
 {{- $artAlt := "A green CRT screen and a chipped red desk lamp frame a red train crossing the river below a futuristic skyline of towers and rooftop gardens." }}
 {{- $small := $image.Resize "768x webp q91" }}
@@ -19,11 +22,15 @@
     </div>
   </header>
   <figure class="cover-stage">
-    <img class="cover-art" src="{{ $image.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $medium.RelPermalink }} {{ $medium.Width }}w, {{ $image.RelPermalink }} {{ $image.Width }}w"
-      sizes="(max-width: 1365px) 92vw, 1256px" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ $artAlt }}" fetchpriority="high">
+    <div class="window-seat" data-bridge="{{ $bridge.RelPermalink }}"
+         data-far-water="{{ $farWater.RelPermalink }}" data-near-water="{{ $nearWater.RelPermalink }}">
+      <img class="cover-art" src="{{ $image.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $medium.RelPermalink }} {{ $medium.Width }}w, {{ $image.RelPermalink }} {{ $image.Width }}w"
+        sizes="(max-width: 1365px) 92vw, 1256px" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ $artAlt }}" fetchpriority="high">
+    </div>
     <figcaption class="frame-caption">
       <span class="frame-title">{{ $artTitle }}</span>
       <span class="frame-place">River district</span>
+      <button type="button" class="frame-motion" hidden>Pause</button>
       <a class="frame-link" href="{{ $image.RelPermalink }}" data-title="{{ $artTitle }}" data-alt="{{ $artAlt }}" aria-label="View the full {{ $artTitle }} illustration"><span class="frame-icon" aria-hidden="true"></span>Full frame</a>
     </figcaption>
   </figure>
@@ -34,7 +41,7 @@
     <form method="dialog"><button autofocus>Close <span aria-hidden="true">×</span></button></form>
   </div>
 </dialog>
-{{- $viewer := resources.Get "js/art-viewer.js" | minify | fingerprint }}
+{{- $viewer := resources.Get "js/art-viewer.js" | js.Build (dict "minify" true) | fingerprint }}
 <script defer src="{{ $viewer.RelPermalink }}" integrity="{{ $viewer.Data.Integrity }}"></script>
 <div class="home-features">
   <section class="home-feature home-desk" aria-labelledby="home-desk">

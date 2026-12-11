@@ -44,6 +44,35 @@ Maintain the foreground placement and size exactly. Give the nearby props the im
 
 </details>
 
+### Window seat animation
+
+The original illustration remains the still frame. The animation uses a small [empty bridge](assets/images/window-seat-bridge.webp) behind the moving train. Keep the 2021 × 778 coordinate system in [the animation](assets/js/window-seat.js) aligned with the painting. The bridge strip begins at (896, 416) and measures 560 × 80 pixels.
+
+<details>
+<summary>Empty bridge prompt for built-in ImageGen</summary>
+
+Use [Wired glass](assets/images/window-seat-wired-glass.webp) as the input.
+
+```text
+Use case: precise-object-edit. Make an empty background cel for animating this EXACT illustration. Keep the original 2021 by 778 frame and exact pixel registration. Remove only the tiny red elevated passenger train in the middle of the river, and the narrow black train shadow that goes with it. The bridge must stay in the picture as a perfectly straight empty elevated concrete railway bridge going all the way across the river in exactly the same place at exactly the same height. Extend its existing thin empty gray rails, edge and tiny posts seamlessly across the space where the train stood. Use the exposed bridge just to the left and right for reference. Continue the blue river, white sun glints and distant green islands naturally through the small gap above the rails. The result should look like the very next frame a few seconds after the last carriage has left. Nothing on the bridge.
+Strict continuity. Everything else is locked: all other pixels unchanged, same dimensions, same framing, absolutely no shifting or zoom, same color and lighting, no new objects. Keep the red desk lamp, CRT screen, chair, mesh, boats, high-rise buildings and all the foreground exactly intact. Full-bleed wide 2.6:1 movie background. No text.
+```
+
+</details>
+
+The [ferries](assets/js/window-river.js) use two crops of the empty river. The [far bank](assets/images/window-seat-far-water.webp) starts at (684, 376) and measures 292 × 62. The [near bank](assets/images/window-seat-near-water.webp) starts at (1256, 506) and measures 234 × 76. Keep both registered to the original hulls. The boats enter and leave behind buildings and the viaduct. The [clouds](assets/js/window-sky.js) drift behind stationary glass. The [butterfly and gulls](assets/js/window-wildlife.js) follow separate paths and clocks. The butterfly rests on the red enamel for 3.4 seconds.
+
+<details>
+<summary>Empty river prompt for built-in ImageGen</summary>
+
+Use [Wired glass](assets/images/window-seat-wired-glass.webp) as the input.
+
+```text
+Precise object removal for a looping animation background. This exact 2021 x 778 2.6:1 panorama is locked in place. Remove ONLY the three tiny passenger boats on the blue water, their reflections, and their thin trailing wakes. The two tiny ferries are above the train just left of center, the slightly larger one is below and to the right of the train between two bridge pillars. Restore just calm, continuous silvery blue river, with a few small horizontal glints. Keep the red train and empty spaces between the bridge pillars, keep the exact bridge, the precise riverbanks, all trees, buildings, bright reflection on the river, all the other elements including the entire desk and lamp exactly in the original place, unchanged. No new elements, no ships at all, no other changes, no zoom, no pan, no change of light, color or texture. An empty stretch of water with all three boats removed.
+```
+
+</details>
+
 ### Packet vortex
 
 **Reusable ImageGen prompt.** Use the Open Frequency radio illustration as the reference for ink weight, chipped vermilion enamel, warm ivory keys and cool daylight. Paint a 2.6:1 panorama from a standing operator’s viewpoint. Put a petrol-teal CRT and keyboard within reach on the left. Fill the curved glass with a green phosphor terminal. Set a compact packet log in monospaced type on the left, with a bright block cursor. On the right, vary the length and brightness of narrow columns of falling glyphs. Let daylight reflections show through the upper edge of the glass. Through the open window, show a lift drawing individual translucent mint packets from a cylindrical storage tank. Follow the packets along a clear guide to a red articulated gripper that fits a notched piece into a block. At the far right, rotate successive blocks into the depth of a tilted induction ring. Keep daylight between the machines so that the distant city and its skybridge remain visible.
