@@ -1,7 +1,7 @@
 {{- define "main" }}
-{{- $image := resources.Get "images/packet-trace.webp" }}
-{{- $artTitle := "Packet vortex" }}
-{{- $artAlt := "Green packet logs and columns of glowing characters fill the CRT. Beyond it, a lift draws mint-green blocks from a storage silo. A red gripper fits two pieces together before the blocks spiral into a tilted ring." }}
+{{- $image := resources.Get "images/window-seat-wired-glass.webp" }}
+{{- $artTitle := "Window seat" }}
+{{- $artAlt := "A green CRT screen and a chipped red desk lamp frame a red train crossing the river below a futuristic skyline of towers and rooftop gardens." }}
 {{- $small := $image.Resize "768x webp q91" }}
 {{- $medium := $image.Resize "1280x webp q91" }}
 <section class="cover" aria-labelledby="home-title">
@@ -23,7 +23,7 @@
       sizes="(max-width: 1365px) 92vw, 1256px" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ $artAlt }}" fetchpriority="high">
     <figcaption class="frame-caption">
       <span class="frame-title">{{ $artTitle }}</span>
-      <span class="frame-place">Control station</span>
+      <span class="frame-place">River district</span>
       <a class="frame-link" href="{{ $image.RelPermalink }}" data-title="{{ $artTitle }}" data-alt="{{ $artAlt }}" aria-label="View the full {{ $artTitle }} illustration"><span class="frame-icon" aria-hidden="true"></span>Full frame</a>
     </figcaption>
   </figure>
