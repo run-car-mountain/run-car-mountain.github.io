@@ -1,6 +1,6 @@
 # Visual identity
 
-The site takes its visual cues from the title cards and painted backgrounds of late-1980s and 1990s Japanese science-fiction animation. The CV terminal is the color and material reference for new artwork. The homepage pairs a typographic title card with a harbour panorama. Collection pages use actual counts, publication dates and rules to establish scale on the paper.
+The site takes its visual cues from the title cards and painted backgrounds of late-1980s and 1990s Japanese science-fiction animation. The CV terminal is the color and material reference for new artwork. The homepage pairs a typographic title card with an operator’s view of a rooftop data pipeline. Collection pages use actual counts, publication dates and rules to establish scale on the paper.
 
 ## Type, ink and paper
 
@@ -8,16 +8,16 @@ The site takes its visual cues from the title cards and painted backgrounds of l
 - Use Barlow Condensed for short labels, Space Grotesk for reading, IBM Plex Mono for metadata, and the Bodoni 72 / Didot / Times New Roman serif stack for title cards. Reserve tight tracking for large single words. Multiword headlines need visible word spaces.
 - Set the primary navigation into one charcoal rail with ivory key faces, mint hover and a persistent vermilion key for the current section. Use an inset dashed outline for keyboard focus.
 - On a text-only article, anchor the opening with an ink title card, a short dated colophon and a contents margin. The book index opens like facing pages, and the bibliography uses publication years as marginal headings.
-- Set dark ink `#17201f` on warm paper `#f4f1e8`. Vermilion `#b73222` connects the printed titles and current-section markers to the painted machinery. Teal `#185e55` identifies links. Mint phosphor belongs with the digital packets and the CRT.
+- Set dark ink `#17201f` on warm paper `#f4f1e8`. Vermilion `#b73222` connects the printed titles and current-section markers to the painted machinery. Teal `#185e55` identifies links. In the paintings, use luminous mint for screen traces, working indicator lamps and translucent data packets.
 - Keep text on opaque surfaces. Use fine rules to align records and generous space around long-form writing. In the directory, a persistent vermilion bar and tinted row identify the current category. Hover underlines the category label in teal.
 
 ## Illustration prompt keywords
 
 Use the built-in ImageGen tool with the CV painting as the style reference. Common prompt vocabulary includes *hand-painted theatrical animation background, opaque poster color on paper, deliberate ink contours, broad cast shadows, chipped vermilion enamel, dusty petrol-teal steel, cool daylight through wired glass, pale concrete in atmospheric perspective*. Concentrate scratches on corners and working parts. Keep large areas of paint quiet enough for the silhouette to read at thumbnail size.
 
-### Tidal exchange
+### Packet vortex
 
-**Reusable prompt.** A panoramic cel-film background from water level in an imagined Hamburg harbour after rain. On the left, exposed storage caissons hold shelves of mint packets. A pipe carries the packets past brick warehouses. Across the water, two immense chipped vermilion crescents form a split indexing ring. An offset spindle lifts a stack of luminous data wafers from the Elbe. Water sheets off the wafers as a small ferry crosses the wake. Use industrial scale, broad planar cel shadows, decisive ink contours and a single diagonal of warm afternoon light on the red armour. Keep the tank cutaway and lifting mechanism legible near the horizontal middle of the frame.
+**Reusable ImageGen prompt.** Use the Open Frequency radio illustration as the reference for ink weight, chipped vermilion enamel, warm ivory keys and cool daylight. Paint a 2.6:1 panorama from a standing operator’s viewpoint. Put a petrol-teal CRT and keyboard within reach on the left. Fill the curved glass with a green phosphor terminal. Set a compact packet log in monospaced type on the left, with a bright block cursor. On the right, vary the length and brightness of narrow columns of falling glyphs. Let daylight reflections show through the upper edge of the glass. Through the open window, show a lift drawing individual translucent mint packets from a cylindrical storage tank. Follow the packets along a clear guide to a red articulated gripper that fits a notched piece into a block. At the far right, rotate successive blocks into the depth of a tilted induction ring. Keep daylight between the machines so that the distant city and its skybridge remain visible.
 
 ### Reference desk
 
@@ -34,4 +34,4 @@ Use a wide shot at desk height. Show a scuffed vermilion enclosure, curved CRT g
 - `assets/css/extended/custom.css` defines the color, spacing and type tokens.
 - `assets/css/extended/home.css` and `layouts/index.html` compose the cover and illustrated reference desk.
 - `assets/css/extended/section-art.css` crops the desk detail for the link directory.
-- `assets/images/tidal-exchange.webp`, `static/illustrations/reference-desk.webp` and `content/about/images/cv-archive.webp` hold the three paintings.
+- `assets/images/packet-trace.webp`, `static/illustrations/reference-desk.webp` and `content/about/images/cv-archive.webp` hold the three main paintings.

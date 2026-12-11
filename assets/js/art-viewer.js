@@ -1,16 +1,22 @@
 (() => {
     const viewer = document.querySelector('.art-viewer');
-    const trigger = document.querySelector('.frame-link');
-    if (!trigger || !viewer || typeof viewer.showModal !== 'function') return;
+    if (!viewer || typeof viewer.showModal !== 'function') return;
 
-    trigger.setAttribute('aria-haspopup', 'dialog');
-    trigger.addEventListener('click', event => {
-        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        const artwork = viewer.querySelector('img');
-        if (!artwork.hasAttribute('src')) artwork.src = artwork.dataset.src;
-        viewer.showModal();
-    });
+    const title = viewer.querySelector('h2');
+    const artwork = new Image();
+    viewer.append(artwork);
+
+    for (const trigger of document.querySelectorAll('.frame-link[data-title]')) {
+        trigger.setAttribute('aria-haspopup', 'dialog');
+        trigger.addEventListener('click', event => {
+            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            title.textContent = trigger.dataset.title;
+            artwork.alt = trigger.dataset.alt;
+            artwork.src = trigger.href;
+            viewer.showModal();
+        });
+    }
 
     viewer.addEventListener('click', event => {
         if (event.target === viewer) viewer.close();

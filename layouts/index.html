@@ -1,7 +1,9 @@
 {{- define "main" }}
-{{- $image := resources.Get "images/tidal-exchange.webp" }}
-{{- $small := $image.Resize "768x webp q84" }}
-{{- $medium := $image.Resize "1280x webp q84" }}
+{{- $image := resources.Get "images/packet-trace.webp" }}
+{{- $artTitle := "Packet vortex" }}
+{{- $artAlt := "Green packet logs and columns of glowing characters fill the CRT. Beyond it, a lift draws mint-green blocks from a storage silo. A red gripper fits two pieces together before the blocks spiral into a tilted ring." }}
+{{- $small := $image.Resize "768x webp q91" }}
+{{- $medium := $image.Resize "1280x webp q91" }}
 <section class="cover" aria-labelledby="home-title">
   <header class="cover-slate">
     <div class="cover-credit">
@@ -18,20 +20,19 @@
   </header>
   <figure class="cover-stage">
     <img class="cover-art" src="{{ $image.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $medium.RelPermalink }} {{ $medium.Width }}w, {{ $image.RelPermalink }} {{ $image.Width }}w"
-      sizes="(max-width: 1365px) 92vw, 1256px" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="A giant split red ring lifts luminous data wafers from Hamburg harbour, across from tanks holding mint-green packets." fetchpriority="high">
+      sizes="(max-width: 1365px) 92vw, 1256px" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ $artAlt }}" fetchpriority="high">
     <figcaption class="frame-caption">
-      <span class="frame-title">Tidal exchange</span>
-      <span class="frame-place">Elbe harbour, imagined</span>
-      <a class="frame-link" href="{{ $image.RelPermalink }}" aria-label="View the full Tidal Exchange illustration"><span class="frame-icon" aria-hidden="true"></span>Full frame</a>
+      <span class="frame-title">{{ $artTitle }}</span>
+      <span class="frame-place">Control station</span>
+      <a class="frame-link" href="{{ $image.RelPermalink }}" data-title="{{ $artTitle }}" data-alt="{{ $artAlt }}" aria-label="View the full {{ $artTitle }} illustration"><span class="frame-icon" aria-hidden="true"></span>Full frame</a>
     </figcaption>
   </figure>
 </section>
 <dialog class="art-viewer" aria-labelledby="art-viewer-title">
   <div class="art-viewer-bar">
-    <h2 id="art-viewer-title">Tidal exchange</h2>
+    <h2 id="art-viewer-title">{{ $artTitle }}</h2>
     <form method="dialog"><button autofocus>Close <span aria-hidden="true">×</span></button></form>
   </div>
-  <img data-src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="Mint packets run along the quay from cutaway storage tanks. Water pours from a stack of data wafers suspended inside a giant red ring above the harbour as a ferry passes.">
 </dialog>
 {{- $viewer := resources.Get "js/art-viewer.js" | minify | fingerprint }}
 <script defer src="{{ $viewer.RelPermalink }}" integrity="{{ $viewer.Data.Integrity }}"></script>
